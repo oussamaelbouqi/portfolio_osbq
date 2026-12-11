@@ -65,8 +65,9 @@ class LanguageManager {
         'nav.contact': 'Contact',
         
         // Hero
-        'hero.greeting': "Hi, I'm Oussama Elbouqi",
-        'hero.title': 'Computer Developer',
+        'hero.greeting': "Hi, I'm Oussama El Bouqi",
+        'hero.title': 'Junior Full Stack .NET Developer',
+        'hero.subtitle': "I build practical web and desktop applications with ASP.NET, C#, SQL Server and React — combining clean code with a designer's eye.",
         'hero.location': 'Tiflet, Morocco',
         'hero.cta1': 'Get In Touch',
         'hero.cta2': 'View Projects',
@@ -79,7 +80,7 @@ class LanguageManager {
         'about.languages': 'Languages',
         'about.interests': 'Interests',
         'about.lang.arabic': 'Arabic (Native)',
-        'about.lang.german': 'German (Intermediate)',
+        'about.lang.german': 'German (B1 in progress)',
         'about.lang.english': 'English (Basic)',
         'about.lang.french': 'French (Beginner)',
         'about.int1': 'Web & Software Development',
@@ -233,7 +234,8 @@ class LanguageManager {
         
         // Hero
         'hero.greeting': 'مرحباً، أنا أسامة البوقي',
-        'hero.title': 'مطور معلوماتي',
+        'hero.title': 'مطور Full Stack .NET مبتدئ',
+        'hero.subtitle': 'أبني تطبيقات ويب وسطح مكتب عملية باستخدام ASP.NET وC# وSQL Server وReact — أجمع بين الكود النظيف وعين المصمم.',
         'hero.location': 'تيفلت، المغرب',
         'hero.cta1': 'تواصل معي',
         'hero.cta2': 'عرض المشاريع',
@@ -247,7 +249,7 @@ class LanguageManager {
         'about.languages': 'اللغات',
         'about.interests': 'الاهتمامات',
         'about.lang.arabic': 'العربية (لغة أم)',
-        'about.lang.german': 'الألمانية (متوسط)',
+        'about.lang.german': 'الألمانية (B1 قيد التحضير)',
         'about.lang.english': 'الإنجليزية (أساسي)',
         'about.lang.french': 'الفرنسية (مبتدئ)',
         'about.int1': 'تطوير الويب والبرمجيات',
@@ -399,8 +401,9 @@ class LanguageManager {
         'nav.contact': 'Contact',
         
         // Hero
-        'hero.greeting': 'Bonjour, je suis Oussama Elbouqi',
-        'hero.title': 'Développeur Informatique',
+        'hero.greeting': 'Bonjour, je suis Oussama El Bouqi',
+        'hero.title': 'Développeur Full Stack .NET Junior',
+        'hero.subtitle': "Je développe des applications web et desktop pratiques avec ASP.NET, C#, SQL Server et React — en combinant code propre et œil de designer.",
         'hero.location': 'Tiflet, Maroc',
         'hero.cta1': 'Me Contacter',
         'hero.cta2': 'Voir les Projets',
@@ -414,7 +417,7 @@ class LanguageManager {
         'about.languages': 'Langues',
         'about.interests': 'Intérêts',
         'about.lang.arabic': 'Arabe (Natif)',
-        'about.lang.german': 'Allemand (Intermédiaire)',
+        'about.lang.german': 'Allemand (B1 en préparation)',
         'about.lang.english': 'Anglais (Basique)',
         'about.lang.french': 'Français (Débutant)',
         'about.int1': 'Développement Web & Logiciel',
@@ -582,8 +585,9 @@ class LanguageManager {
         'services.reports.desc': 'Erstellung professioneller Berichte und technischer Dokumentation mit Word, Excel und PowerPoint.',
         
         // Hero
-        'hero.greeting': 'Hallo, ich bin Oussama Elbouqi',
-        'hero.title': 'Informatik-Entwickler',
+        'hero.greeting': 'Hallo, ich bin Oussama El Bouqi',
+        'hero.title': 'Junior Full-Stack-.NET-Entwickler',
+        'hero.subtitle': 'Ich entwickle praktische Web- und Desktop-Anwendungen mit ASP.NET, C#, SQL Server und React – sauberer Code mit dem Blick eines Designers.',
         'hero.location': 'Tiflet, Marokko',
         'hero.cta1': 'Kontakt Aufnehmen',
         'hero.cta2': 'Projekte Ansehen',
@@ -597,7 +601,7 @@ class LanguageManager {
         'about.languages': 'Sprachen',
         'about.interests': 'Interessen',
         'about.lang.arabic': 'Arabisch (Muttersprache)',
-        'about.lang.german': 'Deutsch (Mittelstufe)',
+        'about.lang.german': 'Deutsch (B1 in Vorbereitung)',
         'about.lang.english': 'Englisch (Grundkenntnisse)',
         'about.lang.french': 'Französisch (Anfänger)',
         'about.int1': 'Web- & Software-Entwicklung',
