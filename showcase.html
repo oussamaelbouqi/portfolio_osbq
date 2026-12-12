@@ -107,7 +107,7 @@ footer{background:var(--navy);color:#e2e8f0;text-align:center;padding:42px 18px}
       ? counts.all+' عمل: '+counts.video+' فيديو، '+counts.photo+' صورة و'+counts.design+' تصميم. اضغط على أي عمل باش تشوفو كامل.'
       : counts.all+' works: '+counts.video+' videos, '+counts.photo+' photos and '+counts.design+' designs. Tap any work to view it in full.';
     var names={all:{ar:'الكل',en:'All'},video:{ar:'🎬 فيديو',en:'🎬 Video'},photo:{ar:'📸 تصوير',en:'📸 Photography'},design:{ar:'🎨 تصميم',en:'🎨 Design'}};
-    document.querySelectorAll('.filter').forEach(function(b){
+    document.querySelectorAll('.filter[data-filter]').forEach(function(b){
       var f=b.getAttribute('data-filter');
       b.textContent=names[f][lang]+' ('+counts[f]+')';
     });
@@ -146,9 +146,9 @@ footer{background:var(--navy);color:#e2e8f0;text-align:center;padding:42px 18px}
   }
   document.getElementById('lang-ar').addEventListener('click',function(){setLang('ar');});
   document.getElementById('lang-en').addEventListener('click',function(){setLang('en');});
-  document.querySelectorAll('.filter').forEach(function(btn){
+  document.querySelectorAll('.filter[data-filter]').forEach(function(btn){
     btn.addEventListener('click',function(){
-      document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active');});
+      document.querySelectorAll('.filter[data-filter]').forEach(function(b){b.classList.remove('active');});
       btn.classList.add('active'); currentFilter=btn.getAttribute('data-filter'); visibleCount=48; render();
     });
   });
