@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>داشبورد الأعمال — Oussama El Bouqi</title>
+<link rel="icon" href="assets/images/avatar.png">
+<style>
+*{box-sizing:border-box}:root{--navy:#0f172a;--navy2:#1e293b;--amber:#f59e0b;--bg:#f8fafc;--muted:#64748b;--line:#e2e8f0}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--navy);line-height:1.6}
+.wrap{max-width:1180px;margin:auto;padding:0 16px 60px}
+header{background:linear-gradient(145deg,var(--navy),#172554 65%,#1e3a8a);color:#fff;padding:34px 0 26px;margin-bottom:22px}
+h1{margin:0 0 4px;font-size:clamp(1.6rem,5vw,2.4rem)} .hook{color:#fbbf24;font-weight:800;margin:0}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:18px;box-shadow:0 4px 16px rgba(15,23,42,.05)}
+.panel h2{margin:0 0 10px;font-size:1.25rem} .muted{color:var(--muted)} .small{font-size:.9rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,.btn{border:2px solid var(--navy2);background:#fff;color:var(--navy2);border-radius:999px;padding:8px 18px;font:inherit;font-weight:750;cursor:pointer;text-decoration:none;display:inline-block}
+button.primary{background:var(--amber);border-color:var(--amber);color:#1c1005}
+button.danger{border-color:#dc2626;color:#dc2626} button.small{padding:4px 12px;font-size:.88rem}
+button:disabled{opacity:.5;cursor:not-allowed}
+input,select,textarea{width:100%;padding:9px 12px;border:1px solid var(--line);border-radius:10px;font:inherit;background:#fff}
+label{font-weight:700;font-size:.92rem;display:block;margin-bottom:4px}
+.toolbar{display:grid;grid-template-columns:1fr auto auto;gap:10px}
+@media(max-width:640px){.toolbar{grid-template-columns:1fr}}
+.work{display:grid;grid-template-columns:150px 1fr;gap:16px;border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:14px;background:#fff}
+.work.unpublished{opacity:.62;background:#f1f5f9}
+@media(max-width:640px){.work{grid-template-columns:1fr}}
+.preview{position:relative;border-radius:12px;overflow:hidden;background:var(--navy2);aspect-ratio:4/5}
+.preview img{width:100%;height:100%;object-fit:cover;display:block}
+.preview .grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,23,.88),transparent 55%)}
+.preview .play{position:absolute;top:42%;left:50%;transform:translate(-50%,-50%);width:46px;height:46px;border-radius:50%;background:rgba(245,158,11,.94);display:grid;place-items:center;color:#1c1005}
+.preview .ct{position:absolute;bottom:0;right:0;left:0;padding:10px 12px;color:#fff;line-height:1.4}
+.preview .ct strong{color:#fbbf24;font-size:.8rem;display:block}.preview .ct span{font-weight:800;font-size:.92rem}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:640px){.fields{grid-template-columns:1fr}}
+.fields .full{grid-column:1/-1}
+.switch{display:flex;align-items:center;gap:8px;font-weight:800}
+.switch input{width:auto;transform:scale(1.3)}
+#status{white-space:pre-wrap;background:var(--navy);color:#e2e8f0;border-radius:12px;padding:14px;display:none}
+ol{margin:6px 0;padding-inline-start:22px} code{background:#f1f5f9;padding:1px 7px;border-radius:6px;direction:ltr;display:inline-block}
+.warn{background:#fffbeb;border:1px solid #fcd34d;border-radius:12px;padding:12px 14px}
+</style>
+</head>
+<body>
+<header><div class="wrap" style="padding-bottom:0">
+<h1>🎛️ داشبورد الأعمال</h1>
+<p class="hook">تحكّم في النشر والتعديل: من العنوان حتى الغلاف والوصف</p>
+<p class="small" style="color:#dbeafe">هذه الصفحة تعدّل ملف <code>assets/showcase/works.json</code> الذي يقرأه معرض الأعمال. التعديلات تُحفظ تلقائياً كمسودة في متصفحك، ولا تظهر للزوار حتى تنشرها على GitHub.</p>
+</div></header>
+<main class="wrap">
+
+<section class="panel">
+<h2>🚀 النشر على GitHub</h2>
+<div class="warn small">
+<strong>كيفاش كيخدم النشر؟</strong>
+<ol>
+<li>أنشئ توكن خاص (Fine-grained token) من GitHub: <span dir="ltr">Settings → Developer settings → Personal access tokens → Fine-grained tokens → Generate new token</span>.</li>
+<li>اختر المستودع <code>oussamaelbouqi/portfolio_osbq</code> فقط، وامنحه صلاحية <code>Contents: Read and write</code> فقط، ومدة قصيرة.</li>
+<li>الصق التوكن هنا واضغط «نشر على GitHub». سيُحفظ التوكن في جلسة المتصفح فقط (sessionStorage) ويختفي عند إغلاق التبويب، ولن يُرسل لأي مكان آخر غير GitHub.</li>
+<li>بعد النشر، الموقع يتحدّث تلقائياً خلال دقيقة تقريباً.</li>
+</ol>
+<strong>⚠️ ما تشارك التوكن مع حتى واحد.</strong> هذه الصفحة نفسها عامة، لكن بلا توكن ما يقدر حتى واحد يبدّل شي حاجة — التوكن هو الحماية الحقيقية، ماشي كلمة سر في الصفحة.
+</div>
+<div class="row" style="margin-top:12px">
+<input type="password" id="token" placeholder="الصق GitHub token هنا (ghp_… أو github_pat_…)" dir="ltr" style="flex:1;min-width:240px" autocomplete="off">
+<button class="primary" id="publish">🚀 نشر على GitHub</button>
+</div>
+<div class="row" style="margin-top:10px">
+<button id="export">⬇️ تصدير works.json</button>
+<label class="btn" style="margin:0">⬆️ استيراد works.json<input type="file" id="import" accept="application/json" hidden></label>
+<button id="reset">↩️ تجاهل المسودة وإعادة التحميل من الموقع</button>
+<a class="btn" href="showcase.html" target="_blank" rel="noopener">👁️ معاينة المعرض</a>
+</div>
+<p class="muted small" id="draft-info"></p>
+<div id="status"></div>
+</section>
+
+<section class="panel">
+<h2>➕ إضافة عمل جديد</h2>
+<div class="fields">
+<div><label>العنوان بالعربية</label><input id="new-title-ar" placeholder="مثال: فيديو ترويجي جديد"></div>
+<div><label>Title in English</label><input id="new-title-en" dir="ltr" placeholder="e.g. New promotional video"></div>
+<div><label>الزبون / الجهة</label><input id="new-client" placeholder="مثال: Fondation Nibras"></div>
+<div><label>النوع</label><select id="new-cat"><option value="video">🎬 فيديو</option><option value="photo">📸 تصوير</option><option value="design">🎨 تصميم</option></select></div>
+<div class="full"><label>رابط العمل (Drive أو غيره)</label><input id="new-link" dir="ltr" placeholder="https://drive.google.com/file/d/…/view"></div>
+<div class="full"><label>رابط الغلاف (اختياري — إلا خليتيه خاوي غادي نستعملو صورة Drive تلقائياً)</label><input id="new-cover" dir="ltr" placeholder="https://…"></div>
+</div>
+<div class="row" style="margin-top:12px"><button class="primary" id="add">➕ زيد العمل</button></div>
+</section>
+
+<section class="panel">
+<h2>🗂️ الأعمال <span class="muted" id="counts"></span></h2>
+<div class="toolbar">
+<input id="search" placeholder="🔎 قلب بالعنوان أو الزبون…">
+<select id="filter-cat"><option value="all">كل الأنواع</option><option value="video">🎬 فيديو</option><option value="photo">📸 تصوير</option><option value="design">🎨 تصميم</option></select>
+<select id="filter-pub"><option value="all">المنشور والمخفي</option><option value="pub">المنشور فقط</option><option value="unpub">المخفي فقط</option></select>
+</div>
+</section>
+
+<div id="list"></div>
+</main>
+
+<script>
+(function(){
+'use strict';
+var REPO='oussamaelbouqi/portfolio_osbq', BRANCH='main', PATH='assets/showcase/works.json';
+var works=[], uploads={}; // id -> {dataUrl, ext}
+var $=function(id){return document.getElementById(id);};
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+function status(msg){var el=$('status');el.style.display='block';el.textContent=msg;}
+function saveDraft(){
+  try{
+    localStorage.setItem('showcase-admin-draft',JSON.stringify(works));
+    localStorage.setItem('showcase-admin-uploads',JSON.stringify(uploads));
+    $('draft-info').textContent='💾 المسودة محفوظة في متصفحك ('+new Date().toLocaleTimeString()+'). ما تنساش تنشر باش تبان للزوار.';
+  }catch(e){
+    $('draft-info').textContent='⚠️ المسودة كبيرة بزاف على حفظ المتصفح (غالباً بسبب صورة غلاف مرفوعة). انشر دابا أو صغّر الصورة.';
+  }
+}
+function sorted(){return works.slice().sort(function(a,b){return (a.order||0)-(b.order||0);});}
+function renumber(){sorted().forEach(function(w,i){w.order=i+1;});}
+function find(id){return works.find(function(w){return w.id===id;});}
+
+function cardHtml(w){
+  var cover=uploads[w.id]?uploads[w.id].dataUrl:w.cover_url;
+  var isVideo=w.category==='video';
+  return '<article class="work'+(w.published?'':' unpublished')+'" data-id="'+esc(w.id)+'">'
+  +'<div><div class="preview"><img src="'+esc(cover)+'" alt="">'
+  +(isVideo?'<span class="grad"></span><span class="play">▶</span><span class="ct"><strong>'+esc(w.client)+'</strong><span>'+esc(w.title_ar)+'</span></span>':'')
+  +'</div>'
+  +'<label class="switch" style="margin-top:10px"><input type="checkbox" data-f="published" '+(w.published?'checked':'')+'> '+(w.published?'✅ منشور':'🚫 مخفي')+'</label>'
+  +'<div class="row" style="margin-top:8px"><button class="small" data-act="up">⬆️ طلّع</button><button class="small" data-act="down">⬇️ نزّل</button></div>'
+  +'<div class="row" style="margin-top:8px"><button class="small" data-act="dup">📄 نسخ</button><button class="small danger" data-act="del">🗑️ حذف</button></div>'
+  +'</div>'
+  +'<div class="fields">'
+  +'<div><label>العنوان بالعربية</label><input data-f="title_ar" value="'+esc(w.title_ar)+'"></div>'
+  +'<div><label>Title in English</label><input data-f="title_en" dir="ltr" value="'+esc(w.title_en)+'"></div>'
+  +'<div><label>الوصف بالعربية</label><input data-f="description_ar" value="'+esc(w.description_ar)+'"></div>'
+  +'<div><label>Description in English</label><input data-f="description_en" dir="ltr" value="'+esc(w.description_en)+'"></div>'
+  +'<div><label>الزبون / الجهة</label><input data-f="client" value="'+esc(w.client)+'"></div>'
+  +'<div><label>النوع</label><select data-f="category">'
+  +['video','photo','design'].map(function(c){return '<option value="'+c+'"'+(w.category===c?' selected':'')+'>'+({video:'🎬 فيديو',photo:'📸 تصوير',design:'🎨 تصميم'})[c]+'</option>';}).join('')
+  +'</select></div>'
+  +'<div class="full"><label>رابط العمل</label><input data-f="link_url" dir="ltr" value="'+esc(w.link_url)+'"></div>'
+  +'<div class="full"><label>رابط الغلاف</label><input data-f="cover_url" dir="ltr" value="'+esc(w.cover_url)+'"></div>'
+  +'<div class="full"><label>أو ارفع صورة غلاف من جهازك (تُرفع مع النشر؛ صورة صغيرة أفضل، أقل من 1MB)</label>'
+  +'<input type="file" accept="image/*" data-act="upload"></div>'
+  +(isVideo?'<div><label>المدة (مثال 1:23)</label><input data-f="duration" dir="ltr" value="'+esc(w.duration||'')+'"></div>':'')
+  +'</div></article>';
+}
+function render(){
+  var q=$('search').value.trim().toLowerCase(), cat=$('filter-cat').value, pub=$('filter-pub').value;
+  var list=sorted().filter(function(w){
+    if(cat!=='all'&&w.category!==cat)return false;
+    if(pub==='pub'&&!w.published)return false;
+    if(pub==='unpub'&&w.published)return false;
+    if(q&&((w.title_ar+' '+w.title_en+' '+w.client).toLowerCase().indexOf(q)===-1))return false;
+    return true;
+  });
+  $('list').innerHTML=list.map(cardHtml).join('')||'<p class="muted">ما كاين حتى عمل مطابق.</p>';
+  var pubCount=works.filter(function(w){return w.published;}).length;
+  $('counts').textContent='— '+works.length+' عمل ('+pubCount+' منشور، '+(works.length-pubCount)+' مخفي)';
+}
+function refreshPreview(article,w){
+  var cover=uploads[w.id]?uploads[w.id].dataUrl:w.cover_url;
+  var img=article.querySelector('.preview img'); if(img)img.src=cover;
+  var ct=article.querySelector('.preview .ct');
+  if(ct)ct.innerHTML='<strong>'+esc(w.client)+'</strong><span>'+esc(w.title_ar)+'</span>';
+}
+
+$('list').addEventListener('input',function(e){
+  var article=e.target.closest('.work'); if(!article)return;
+  var w=find(article.getAttribute('data-id')); if(!w)return;
+  var f=e.target.getAttribute('data-f');
+  if(f==='published'){w.published=e.target.checked;saveDraft();render();return;}
+  if(f){w[f]=e.target.value;saveDraft();refreshPreview(article,w);}
+});
+$('list').addEventListener('change',function(e){
+  var article=e.target.closest('.work'); if(!article)return;
+  var w=find(article.getAttribute('data-id')); if(!w)return;
+  if(e.target.getAttribute('data-act')==='upload'&&e.target.files[0]){
+    var file=e.target.files[0];
+    if(file.size>1500000){alert('الصورة كبيرة بزاف (أكثر من 1.5MB). صغّرها وعاود.');return;}
+    var reader=new FileReader();
+    reader.onload=function(){
+      uploads[w.id]={dataUrl:reader.result,ext:(file.name.split('.').pop()||'jpg').toLowerCase().replace(/[^a-z0-9]/g,'')||'jpg'};
+      saveDraft();refreshPreview(article,w);
+      status('🖼️ الغلاف الجديد جاهز كمعاينة. غادي يترفع كملف في المستودع ملي تضغط «نشر على GitHub».');
+    };
+    reader.readAsDataURL(file);
+  }
+  if(e.target.getAttribute('data-f')==='category'){w.category=e.target.value;saveDraft();render();}
+});
+$('list').addEventListener('click',function(e){
+  var btn=e.target.closest('button[data-act]'); if(!btn)return;
+  var article=btn.closest('.work'); var w=find(article.getAttribute('data-id')); if(!w)return;
+  var act=btn.getAttribute('data-act'), arr=sorted(), i=arr.indexOf(w);
+  if(act==='up'&&i>0){var t=arr[i-1].order;arr[i-1].order=w.order;w.order=t;}
+  if(act==='down'&&i<arr.length-1){var t2=arr[i+1].order;arr[i+1].order=w.order;w.order=t2;}
+  if(act==='dup'){
+    var copy=JSON.parse(JSON.stringify(w));
+    copy.id='work-'+Date.now(); copy.title_ar+=' (نسخة)'; copy.title_en+=' (copy)';
+    copy.order=w.order+0.5; works.push(copy);
+  }
+  if(act==='del'){
+    if(!confirm('تحذف «'+w.title_ar+'» من المعرض؟ (الملف الأصلي في Drive ما غاديش يتمس)'))return;
+    works=works.filter(function(x){return x.id!==w.id;}); delete uploads[w.id];
+  }
+  renumber(); saveDraft(); render();
+});
+['search','filter-cat','filter-pub'].forEach(function(id){$(id).addEventListener('input',render);});
+
+$('add').addEventListener('click',function(){
+  var link=$('new-link').value.trim(), cover=$('new-cover').value.trim();
+  var m=link.match(/drive\.google\.com\/file\/d\/([\w-]+)/);
+  if(!cover&&m)cover='https://drive.google.com/thumbnail?id='+m[1]+'&sz=w1000';
+  var w={id:m?m[1]:'work-'+Date.now(),category:$('new-cat').value,client:$('new-client').value.trim(),
+    title_ar:$('new-title-ar').value.trim(),title_en:$('new-title-en').value.trim(),
+    description_ar:'',description_en:'',cover_url:cover,link_url:link,duration:'',
+    published:true,order:works.length+1};
+  if(!w.title_ar||!w.link_url){alert('خاص على الأقل العنوان بالعربية ورابط العمل.');return;}
+  if(find(w.id)){alert('هاد العمل ديجا كاين في اللائحة.');return;}
+  works.unshift(w); renumber(); saveDraft(); render();
+  status('➕ تزاد «'+w.title_ar+'» في الأول. عدّل الوصف والغلاف إلا بغيتي، ومن بعد انشر.');
+});
+
+$('export').addEventListener('click',function(){
+  renumber();
+  var blob=new Blob([JSON.stringify(sorted(),null,2)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='works.json';a.click();
+  URL.revokeObjectURL(a.href);
+});
+$('import').addEventListener('change',function(e){
+  var file=e.target.files[0]; if(!file)return;
+  file.text().then(function(t){
+    var data=JSON.parse(t);
+    if(!Array.isArray(data))throw new Error('bad');
+    works=data; uploads={}; renumber(); saveDraft(); render();
+    status('⬆️ تم الاستيراد: '+works.length+' عمل. راجعهم وانشر ملي تكون واجد.');
+  }).catch(function(){alert('الملف ماشي works.json صحيح.');});
+});
+$('reset').addEventListener('click',function(){
+  if(!confirm('تتجاهل المسودة المحفوظة وتعاود التحميل من الموقع؟'))return;
+  localStorage.removeItem('showcase-admin-draft');localStorage.removeItem('showcase-admin-uploads');
+  uploads={};load();
+});
+
+function b64encode(str){return btoa(unescape(encodeURIComponent(str)));}
+function gh(token,path,opts){
+  opts=opts||{};
+  return fetch('https://api.github.com/repos/'+REPO+'/contents/'+path,{
+    method:opts.method||'GET',
+    headers:{'Authorization':'Bearer '+token,'Accept':'application/vnd.github+json','Content-Type':'application/json'},
+    body:opts.body?JSON.stringify(opts.body):undefined
+  }).then(function(r){
+    return r.json().catch(function(){return {};}).then(function(j){
+      if(!r.ok)throw new Error('GitHub '+r.status+': '+(j.message||'خطأ'));
+      return j;
+    });
+  });
+}
+$('publish').addEventListener('click',function(){
+  var token=$('token').value.trim()||sessionStorage.getItem('gh-token')||'';
+  if(!token){alert('الصق التوكن أولاً (شوف التعليمات الفوق).');return;}
+  sessionStorage.setItem('gh-token',token);
+  renumber();
+  var btn=$('publish');btn.disabled=true;
+  status('⏳ كننشر…');
+  var chain=Promise.resolve();
+  Object.keys(uploads).forEach(function(id){
+    chain=chain.then(function(){
+      var w=find(id); if(!w)return;
+      var path='assets/showcase/covers/upload-'+id.replace(/[^\w-]/g,'')+'.'+uploads[id].ext;
+      var base64=uploads[id].dataUrl.split(',')[1];
+      status('⏳ كنرفع غلاف «'+w.title_ar+'»…');
+      return gh(token,path).then(function(existing){
+        return gh(token,path,{method:'PUT',body:{message:'Update cover for '+w.title_en,content:base64,sha:existing.sha,branch:BRANCH}});
+      }).catch(function(err){
+        if(String(err.message).indexOf('404')===-1)throw err;
+        return gh(token,path,{method:'PUT',body:{message:'Add cover for '+w.title_en,content:base64,branch:BRANCH}});
+      }).then(function(){w.cover_url=path;delete uploads[id];});
+    });
+  });
+  chain.then(function(){
+    status('⏳ كننشر works.json…');
+    return gh(token,PATH).then(function(existing){
+      return gh(token,PATH,{method:'PUT',body:{message:'Update showcase works from dashboard',
+        content:b64encode(JSON.stringify(sorted(),null,2)+'\n'),sha:existing.sha,branch:BRANCH}});
+    });
+  }).then(function(){
+    saveDraft();render();
+    status('✅ تم النشر! الموقع غادي يتحدّث خلال دقيقة تقريباً:\nhttps://oussamaelbouqi.github.io/portfolio_osbq/showcase.html');
+  }).catch(function(err){
+    status('❌ ما تمش النشر: '+err.message+'\nتأكد بلي التوكن صحيح وعندو صلاحية Contents: Read and write على مستودع portfolio_osbq. المسودة باقية محفوظة عندك.');
+  }).finally(function(){btn.disabled=false;});
+});
+
+function load(){
+  var draft=null;
+  try{draft=JSON.parse(localStorage.getItem('showcase-admin-draft')||'null');
+      uploads=JSON.parse(localStorage.getItem('showcase-admin-uploads')||'{}');}catch(e){}
+  if(Array.isArray(draft)&&draft.length){
+    works=draft;renumber();render();
+    $('draft-info').textContent='💾 لقينا مسودة محفوظة في متصفحك — هي اللي باينة دابا. إلا بغيتي النسخة المنشورة، اضغط «تجاهل المسودة».';
+    return;
+  }
+  fetch('assets/showcase/works.json',{cache:'no-cache'})
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(data){works=data;renumber();render();})
+    .catch(function(){status('❌ ما قدرناش نحمّلو works.json من الموقع. تأكد من الاتصال وعاود تحميل الصفحة.');});
+}
+if(sessionStorage.getItem('gh-token'))$('token').placeholder='التوكن محفوظ في هذه الجلسة — الصق واحد جديد إلا بغيتي تبدلو';
+load();
+})();
+</script>
+</body></html>

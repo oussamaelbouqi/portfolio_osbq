@@ -4,19 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أعمالي | My Work — Oussama El Bouqi</title>
-<meta name="description" content="معرض أعمال مختار لأسامة البوكي: فيديو UGC، تصوير، تصميم وتطوير ويب .NET. Selected creative work by Oussama El Bouqi.">
+<meta name="description" content="معرض أعمال مختار لأسامة البوكي: فيديو UGC، تصوير، تصميم وتطوير ويب .NET. Selected creative work by Oussama El Bouqi: UGC video, photography, design and .NET web development.">
 <meta property="og:title" content="أعمالي | My Work — Oussama El Bouqi">
-<meta property="og:description" content="أبني بالكود… وأحكي بالصورة. فيديو، تصوير، تصميم وويب.">
+<meta property="og:description" content="أبني بالكود… وأحكي بالصورة. I build with code… and tell stories in pictures.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://oussamaelbouqi.github.io/portfolio_osbq/showcase.html">
 <meta property="og:image" content="https://oussamaelbouqi.github.io/portfolio_osbq/assets/images/avatar.png">
 <link rel="icon" href="assets/images/avatar.png">
 <link rel="preconnect" href="https://drive.google.com">
 <style>
-*{box-sizing:border-box}:root{--navy:#0f172a;--navy2:#1e293b;--blue:#2563eb;--amber:#f59e0b;--bg:#f8fafc;--text:#0f172a;--muted:#64748b;--card:#fff;--line:#e2e8f0}
+*{box-sizing:border-box}:root{--navy:#0f172a;--navy2:#1e293b;--amber:#f59e0b;--bg:#f8fafc;--text:#0f172a;--muted:#64748b;--card:#fff;--line:#e2e8f0}
 body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.7}
 a{color:inherit} .wrap{max-width:1120px;margin:auto;padding:0 18px}
-header{background:radial-gradient(700px 380px at 85% -10%,rgba(245,158,11,.35),transparent 60%),linear-gradient(145deg,var(--navy),#172554 65%,#1e3a8a);color:#fff;padding:54px 0 44px;text-align:center}
+header{position:relative;background:radial-gradient(700px 380px at 85% -10%,rgba(245,158,11,.35),transparent 60%),linear-gradient(145deg,var(--navy),#172554 65%,#1e3a8a);color:#fff;padding:54px 0 44px;text-align:center}
+.lang-toggle{position:absolute;top:16px;inset-inline-end:16px;display:flex;border:2px solid rgba(255,255,255,.6);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:transparent;color:#fff;border:0;padding:7px 16px;font:inherit;font-weight:800;cursor:pointer}
+.lang-toggle button.active{background:var(--amber);color:#1c1005}
 .avatar{width:104px;height:104px;border-radius:50%;object-fit:cover;border:4px solid rgba(255,255,255,.9);box-shadow:0 14px 34px rgba(0,0,0,.35)}
 h1{margin:16px 0 4px;font-size:clamp(2rem,7vw,3.4rem);line-height:1.2} .hook{font-size:clamp(1.25rem,4.5vw,1.8rem);font-weight:800;color:#fbbf24;margin:8px 0}
 .sub{color:#dbeafe;max-width:680px;margin:0 auto 22px} .cta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
@@ -30,510 +33,134 @@ section{padding:38px 0} h2{font-size:1.7rem;margin:0 0 6px} .lead{color:var(--mu
 .card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(15,23,42,.07);transition:transform .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(15,23,42,.13)} .card.hidden{display:none}
 .thumb{position:relative;display:block;aspect-ratio:4/5;background:var(--navy2);overflow:hidden} .thumb img{width:100%;height:100%;object-fit:cover;display:block}
-.play{position:absolute;inset:0;margin:auto;width:58px;height:58px;border-radius:50%;background:rgba(245,158,11,.94);color:#1c1005;display:grid;place-items:center;font-size:1.35rem;padding-inline-start:4px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.cover-grad{position:absolute;inset:0;background:linear-gradient(to top,rgba(2,6,23,.88) 0%,rgba(2,6,23,.35) 34%,transparent 58%)}
+.play{position:absolute;top:42%;inset-inline-start:50%;transform:translate(-50%,-50%);width:58px;height:58px;border-radius:50%;background:rgba(245,158,11,.94);color:#1c1005;display:grid;place-items:center;font-size:1.35rem;padding-inline-start:4px;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+[dir="rtl"] .play{transform:translate(50%,-50%)}
+.duration{position:absolute;top:10px;inset-inline-end:10px;background:rgba(2,6,23,.78);color:#fff;border-radius:999px;padding:1px 10px;font-size:.8rem;font-weight:700;direction:ltr}
+.cover-text{position:absolute;inset-inline:0;bottom:0;padding:14px 16px;color:#fff;display:flex;flex-direction:column;line-height:1.45}
+.cover-text strong{color:#fbbf24;font-size:.85rem} .cover-text span{font-weight:800;font-size:1rem}
 .card-body{padding:15px 17px 18px} .badge{display:inline-block;background:#fef3c7;color:#92400e;border-radius:999px;padding:2px 11px;font-size:.83rem;font-weight:750}
 .card h3{margin:9px 0 2px;font-size:1.08rem;line-height:1.45} .card p{margin:0;color:var(--muted);font-size:.94rem}
 footer{background:var(--navy);color:#e2e8f0;text-align:center;padding:42px 18px} footer .hook{margin-top:0} footer a{color:#fbbf24;font-weight:700;text-decoration:none}
-@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card-body{padding:11px 12px 14px}.card h3{font-size:.95rem}.card p{font-size:.82rem}header{padding:42px 0 36px}}
+@media(max-width:560px){.grid{grid-template-columns:1fr 1fr;gap:12px}.card-body{padding:11px 12px 14px}.card h3{font-size:.95rem}.card p{font-size:.82rem}header{padding:64px 0 36px}.cover-text span{font-size:.85rem}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
+<header>
+<div class="lang-toggle" role="group" aria-label="Language / اللغة">
+<button type="button" id="lang-ar" class="active">العربية</button><button type="button" id="lang-en">EN</button>
+</div>
+<div class="wrap">
 <img class="avatar" src="assets/images/avatar.png" alt="Oussama El Bouqi">
 <h1>Oussama El Bouqi</h1>
-<p class="hook">أبني بالكود… وأحكي بالصورة 🎬</p>
-<p class="sub">معرض مختار من أعمالي الإبداعية: فيديوهات UGC، تصوير فعاليات، وتصاميم سوشيال ميديا لزبناء ومؤسسات — إلى جانب تطوير الويب بـ .NET.<br><span dir="ltr">Selected video, photography &amp; design work.</span></p>
+<p class="hook" data-ar="أبني بالكود… وأحكي بالصورة 🎬" data-en="I build with code… and tell stories in pictures 🎬">أبني بالكود… وأحكي بالصورة 🎬</p>
+<p class="sub" data-ar="معرض مختار من أعمالي الإبداعية: فيديوهات UGC، تصوير فعاليات، وتصاميم سوشيال ميديا لزبناء ومؤسسات — إلى جانب تطوير الويب بـ .NET." data-en="A selected showcase of my creative work: UGC videos, event photography and social-media design for clients and institutions — alongside .NET web development.">معرض مختار من أعمالي الإبداعية: فيديوهات UGC، تصوير فعاليات، وتصاميم سوشيال ميديا لزبناء ومؤسسات — إلى جانب تطوير الويب بـ .NET.</p>
 <div class="cta">
 <a class="btn primary" href="https://www.instagram.com/oussama.elbouqi/" target="_blank" rel="noopener noreferrer">Instagram @oussama.elbouqi</a>
 <a class="btn" href="https://www.instagram.com/obq.creative/" target="_blank" rel="noopener noreferrer">🚀 @obq.creative</a>
-<a class="btn" href="./">البورتفوليو الكامل</a>
+<a class="btn" href="./" data-ar="البورتفوليو الكامل" data-en="Full portfolio">البورتفوليو الكامل</a>
 </div></div></header>
 <main class="wrap">
-<section aria-label="الخدمات">
-<h2>شنو كنقدّم؟</h2><p class="lead">خدمات إبداعية وتقنية، من الفكرة حتى النشر.</p>
+<section>
+<h2 data-ar="شنو كنقدّم؟" data-en="What I offer">شنو كنقدّم؟</h2>
+<p class="lead" data-ar="خدمات إبداعية وتقنية، من الفكرة حتى النشر." data-en="Creative and technical services, from idea to publishing.">خدمات إبداعية وتقنية، من الفكرة حتى النشر.</p>
 <div class="services">
-<span class="chip">📸 تصوير فعاليات وأنشطة</span><span class="chip">🎬 فيديو UGC وريلز — CapCut</span><span class="chip">🎨 تصميم سوشيال ميديا — Canva</span><span class="chip">💻 تطوير ويب — ASP.NET / C# / SQL Server / React</span>
+<span class="chip" data-ar="📸 تصوير فعاليات وأنشطة" data-en="📸 Event &amp; activity photography">📸 تصوير فعاليات وأنشطة</span>
+<span class="chip" data-ar="🎬 فيديو UGC وريلز — CapCut" data-en="🎬 UGC video &amp; reels — CapCut">🎬 فيديو UGC وريلز — CapCut</span>
+<span class="chip" data-ar="🎨 تصميم سوشيال ميديا — Canva" data-en="🎨 Social-media design — Canva">🎨 تصميم سوشيال ميديا — Canva</span>
+<span class="chip" data-ar="💻 تطوير ويب — ASP.NET / C# / SQL Server / React" data-en="💻 Web development — ASP.NET / C# / SQL Server / React">💻 تطوير ويب — ASP.NET / C# / SQL Server / React</span>
 </div></section>
-<section aria-label="الزبناء">
-<h2>اشتغلت مع</h2><p class="lead">مؤسسات وجمعيات ومراكز تكوين.</p>
+<section>
+<h2 data-ar="اشتغلت مع" data-en="Worked with">اشتغلت مع</h2>
+<p class="lead" data-ar="مؤسسات وجمعيات ومراكز تكوين." data-en="Institutions, associations and training centres.">مؤسسات وجمعيات ومراكز تكوين.</p>
 <div class="clients"><span class="chip">Fondation Nibras</span><span class="chip">TYLN</span><span class="chip">LIK Initiative</span><span class="chip">Les Citoyens</span><span class="chip">Center Anass</span><span class="chip">ACTF</span></div>
 </section>
-<section aria-label="معرض الأعمال">
-<h2>أعمال مختارة</h2><p class="lead">45 عمل: 29 فيديو (منهم كل فيديوهات Fondation Nibras الـ23)، 8 صور و8 تصاميم. اضغط على أي عمل باش تشوفو كامل.</p>
-<div class="filters" role="group" aria-label="تصفية الأعمال">
-<button class="filter active" data-filter="all">الكل (45)</button>
-<button class="filter" data-filter="video">🎬 فيديو (29)</button>
-<button class="filter" data-filter="photo">📸 تصوير (8)</button>
-<button class="filter" data-filter="design">🎨 تصميم (8)</button>
+<section>
+<h2 data-ar="أعمال مختارة" data-en="Selected work">أعمال مختارة</h2>
+<p class="lead" id="works-lead"></p>
+<div class="filters" role="group" aria-label="Filter works / تصفية الأعمال">
+<button class="filter active" data-filter="all"></button>
+<button class="filter" data-filter="video"></button>
+<button class="filter" data-filter="photo"></button>
+<button class="filter" data-filter="design"></button>
 </div>
-<div class="grid">
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1o6vHSA8JL_uiC97lp9bnofxB1VJpQf5U/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو ترويجي — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1o6vHSA8JL_uiC97lp9bnofxB1VJpQf5U&sz=w1000" alt="فيديو ترويجي — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو ترويجي</h3>
-          <p><strong>Fondation Nibras</strong> · Promotional video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1aJww9w4eof6c5YA8QC49YNNSftwJYqq9/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو توعوي — مرض السل — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1aJww9w4eof6c5YA8QC49YNNSftwJYqq9&sz=w1000" alt="فيديو توعوي — مرض السل — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو توعوي — مرض السل</h3>
-          <p><strong>Fondation Nibras</strong> · Awareness video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1UhvKFUs8h-ygrXH9oLTBUMnZD20v9t-Z/view" target="_blank" rel="noopener noreferrer" aria-label="النبراس — الخميسات — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1UhvKFUs8h-ygrXH9oLTBUMnZD20v9t-Z&sz=w1000" alt="النبراس — الخميسات — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>النبراس — الخميسات</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1FAqsWAKEeasbS_295zPvdGjCng4KYjzG/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو ترويجي — نسخة — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1FAqsWAKEeasbS_295zPvdGjCng4KYjzG&sz=w1000" alt="فيديو ترويجي — نسخة — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو ترويجي — نسخة</h3>
-          <p><strong>Fondation Nibras</strong> · Promotional video (copy)</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1Bk2LspNeiFvmivp4C6TSRgKUgfzIOwq7/view" target="_blank" rel="noopener noreferrer" aria-label="la tuberculose — samir bazmat — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1Bk2LspNeiFvmivp4C6TSRgKUgfzIOwq7&sz=w1000" alt="la tuberculose — samir bazmat — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>la tuberculose — samir bazmat</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/137Fk5EpbmcXxv4eoreupLwHWwAGHOYJV/view" target="_blank" rel="noopener noreferrer" aria-label="Vidéos — Tuberculose — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=137Fk5EpbmcXxv4eoreupLwHWwAGHOYJV&sz=w1000" alt="Vidéos — Tuberculose — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>Vidéos — Tuberculose</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1p6y53p9FCAIix6ZtrOX-AyfFMZNPEx8u/view" target="_blank" rel="noopener noreferrer" aria-label="حفل التخرج — شعبة الخياطة والفصالة — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1p6y53p9FCAIix6ZtrOX-AyfFMZNPEx8u&sz=w1000" alt="حفل التخرج — شعبة الخياطة والفصالة — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>حفل التخرج — شعبة الخياطة والفصالة</h3>
-          <p><strong>Fondation Nibras</strong> · graduation</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/13pWxoU89QJYhPOhVVuO0Bc57ZvAM_vla/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=13pWxoU89QJYhPOhVVuO0Bc57ZvAM_vla&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1h_-QRxN5Jj3x-LKHomHcw2wjHkVDk8iw/view" target="_blank" rel="noopener noreferrer" aria-label="الاجتماع المحلي للتنسيق والتشاور — الاستجابة لمرض السل — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1h_-QRxN5Jj3x-LKHomHcw2wjHkVDk8iw&sz=w1000" alt="الاجتماع المحلي للتنسيق والتشاور — الاستجابة لمرض السل — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>الاجتماع المحلي للتنسيق والتشاور — الاستجابة لمرض السل</h3>
-          <p><strong>Fondation Nibras</strong> · meeting</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1gDbAPPr7BrZYsyQJ2xrH8Hu0wnRRyMLc/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1gDbAPPr7BrZYsyQJ2xrH8Hu0wnRRyMLc&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1K7gMEhr3MYztk59OldxNU9wpDxN_jWic/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1K7gMEhr3MYztk59OldxNU9wpDxN_jWic&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1NBVfGB72yz-PbOUo19v56goAx0K4Q4Q7/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1NBVfGB72yz-PbOUo19v56goAx0K4Q4Q7&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1eVUnDKEeHPs9MyyBFo7bdKPw3ympsK0r/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1eVUnDKEeHPs9MyyBFo7bdKPw3ympsK0r&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1nqtEe-oFq8EXKhhA3D_82Bb9O5iFlLq_/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1nqtEe-oFq8EXKhhA3D_82Bb9O5iFlLq_&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1f1sPi0K6-mNHr2QXwVoLfX8JKuCiRyq3/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1f1sPi0K6-mNHr2QXwVoLfX8JKuCiRyq3&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1DWAmaE_ojH9wImlhwAdR4QMl2RLz0t2R/view" target="_blank" rel="noopener noreferrer" aria-label="مؤسسة النبراس للتنمية — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1DWAmaE_ojH9wImlhwAdR4QMl2RLz0t2R&sz=w1000" alt="مؤسسة النبراس للتنمية — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>مؤسسة النبراس للتنمية</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1ihWaWY4aYRKYh3u-s3-wwu0Oambw33x5/view" target="_blank" rel="noopener noreferrer" aria-label="مؤسسة النبراس للتنمية 1 — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1ihWaWY4aYRKYh3u-s3-wwu0Oambw33x5&sz=w1000" alt="مؤسسة النبراس للتنمية 1 — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>مؤسسة النبراس للتنمية 1</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1Hej9y7ueGxhTNE3Ndo_1kXhoTrtwtmyW/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1Hej9y7ueGxhTNE3Ndo_1kXhoTrtwtmyW&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1dgPXt2ugih5VLF54yKi931HHrjZ-WpUT/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو — Fondation Nibras — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1dgPXt2ugih5VLF54yKi931HHrjZ-WpUT&sz=w1000" alt="فيديو — Fondation Nibras — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو — Fondation Nibras</h3>
-          <p><strong>Fondation Nibras</strong> · video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1w2ODcPfHF0KiNERhtHVtIOoiKVhwsW4M/view" target="_blank" rel="noopener noreferrer" aria-label="la tuberculose — dr fouad kharmaz — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1w2ODcPfHF0KiNERhtHVtIOoiKVhwsW4M&sz=w1000" alt="la tuberculose — dr fouad kharmaz — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>la tuberculose — dr fouad kharmaz</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1LeJEs8GhgEDXYs8lnW4IP_GwamA3W0Qd/view" target="_blank" rel="noopener noreferrer" aria-label="la tuberculose — dr laghlid monaim — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1LeJEs8GhgEDXYs8lnW4IP_GwamA3W0Qd&sz=w1000" alt="la tuberculose — dr laghlid monaim — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>la tuberculose — dr laghlid monaim</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1kdoRYmxN0GnW7_1_uTRzUU6Ny8VFv4cu/view" target="_blank" rel="noopener noreferrer" aria-label="la tuberculose — dr meryem falla — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1kdoRYmxN0GnW7_1_uTRzUU6Ny8VFv4cu&sz=w1000" alt="la tuberculose — dr meryem falla — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>la tuberculose — dr meryem falla</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1Z2OrqusK0_2X-PWkwNSPY1CuAFW1pZ30/view" target="_blank" rel="noopener noreferrer" aria-label="la tuberculose — bamo mohamed — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1Z2OrqusK0_2X-PWkwNSPY1CuAFW1pZ30&sz=w1000" alt="la tuberculose — bamo mohamed — Fondation Nibras" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>la tuberculose — bamo mohamed</h3>
-          <p><strong>Fondation Nibras</strong> · la tuberculose</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1S7nuR7uYTRinEyjMsGNnUmwr7Z-XLIkR/view" target="_blank" rel="noopener noreferrer" aria-label="فيلم شبابي — الجزء 1 — TYLN">
-          <img src="https://drive.google.com/thumbnail?id=1S7nuR7uYTRinEyjMsGNnUmwr7Z-XLIkR&sz=w1000" alt="فيلم شبابي — الجزء 1 — TYLN" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيلم شبابي — الجزء 1</h3>
-          <p><strong>TYLN</strong> · Youth film</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1nYoO4JGSzJNi7gBUSlcSb-9_r0ZUK02X/view" target="_blank" rel="noopener noreferrer" aria-label="فيلم شبابي — الجزء 2 — TYLN">
-          <img src="https://drive.google.com/thumbnail?id=1nYoO4JGSzJNi7gBUSlcSb-9_r0ZUK02X&sz=w1000" alt="فيلم شبابي — الجزء 2 — TYLN" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيلم شبابي — الجزء 2</h3>
-          <p><strong>TYLN</strong> · Youth film</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1qwp7PvrM9djI8BZcrov-fhdBwqvfR7Hq/view" target="_blank" rel="noopener noreferrer" aria-label="LIK Space — قافلة بسمة — LIK Initiative">
-          <img src="https://drive.google.com/thumbnail?id=1qwp7PvrM9djI8BZcrov-fhdBwqvfR7Hq&sz=w1000" alt="LIK Space — قافلة بسمة — LIK Initiative" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>LIK Space — قافلة بسمة</h3>
-          <p><strong>LIK Initiative</strong> · Caravan Basma</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1K3nojscJq5hD0MGoAit0vu5wdnTy9WYO/view" target="_blank" rel="noopener noreferrer" aria-label="فيلم حركة المواطنون — Les Citoyens">
-          <img src="https://drive.google.com/thumbnail?id=1K3nojscJq5hD0MGoAit0vu5wdnTy9WYO&sz=w1000" alt="فيلم حركة المواطنون — Les Citoyens" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيلم حركة المواطنون</h3>
-          <p><strong>Les Citoyens</strong> · Community film</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1KT4J01lLZkBgplHpK-uo3ideHZBJiN0R/view" target="_blank" rel="noopener noreferrer" aria-label="فيديو المركز — ACL — Center Anass">
-          <img src="https://drive.google.com/thumbnail?id=1KT4J01lLZkBgplHpK-uo3ideHZBJiN0R&sz=w1000" alt="فيديو المركز — ACL — Center Anass" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيديو المركز — ACL</h3>
-          <p><strong>Center Anass</strong> · Centre video</p>
-        </div>
-      </article>
-      <article class="card" data-cat="video">
-        <a class="thumb" href="https://drive.google.com/file/d/1A2FxPZ8i2tAOQEK4lIHt_IdEnrvVBRE6/view" target="_blank" rel="noopener noreferrer" aria-label="فيلم شبابي — الجزء 3 — TYLN">
-          <img src="https://drive.google.com/thumbnail?id=1A2FxPZ8i2tAOQEK4lIHt_IdEnrvVBRE6&sz=w1000" alt="فيلم شبابي — الجزء 3 — TYLN" loading="lazy" decoding="async"><span class="play" aria-hidden="true">▶</span>
-        </a>
-        <div class="card-body">
-          <span class="badge">🎬 فيديو / UGC</span>
-          <h3>فيلم شبابي — الجزء 3</h3>
-          <p><strong>TYLN</strong> · Youth film</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1IEzYNrGKfeNgwmq3ZQ5ZxvboFTulQm0p/view" target="_blank" rel="noopener noreferrer" aria-label="تصوير رياضي — تدريب — ACTF">
-          <img src="https://drive.google.com/thumbnail?id=1IEzYNrGKfeNgwmq3ZQ5ZxvboFTulQm0p&sz=w1000" alt="تصوير رياضي — تدريب — ACTF" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تصوير رياضي — تدريب</h3>
-          <p><strong>ACTF</strong> · Sports photography</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1E5JoqdoGsK0H8xQxLx7aqsCKnvpZ4j76/view" target="_blank" rel="noopener noreferrer" aria-label="تصوير رياضي — حركة — ACTF">
-          <img src="https://drive.google.com/thumbnail?id=1E5JoqdoGsK0H8xQxLx7aqsCKnvpZ4j76&sz=w1000" alt="تصوير رياضي — حركة — ACTF" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تصوير رياضي — حركة</h3>
-          <p><strong>ACTF</strong> · Sports photography</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1kNy-Z3GbKffLfIIbim0mV9uzU0E5YRgx/view" target="_blank" rel="noopener noreferrer" aria-label="تصوير رياضي — لحظات — ACTF">
-          <img src="https://drive.google.com/thumbnail?id=1kNy-Z3GbKffLfIIbim0mV9uzU0E5YRgx&sz=w1000" alt="تصوير رياضي — لحظات — ACTF" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تصوير رياضي — لحظات</h3>
-          <p><strong>ACTF</strong> · Sports photography</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1xHjO5iAJ2A0CvtMqAsZF3kOnbnJ_ouoF/view" target="_blank" rel="noopener noreferrer" aria-label="تصوير رياضي — بورتريه حركي — ACTF">
-          <img src="https://drive.google.com/thumbnail?id=1xHjO5iAJ2A0CvtMqAsZF3kOnbnJ_ouoF&sz=w1000" alt="تصوير رياضي — بورتريه حركي — ACTF" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تصوير رياضي — بورتريه حركي</h3>
-          <p><strong>ACTF</strong> · Sports photography</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/11ozfejVPVoAryjzdneTZ7NsqxLp-yy-L/view" target="_blank" rel="noopener noreferrer" aria-label="تغطية فعالية — ورشة — Les Citoyens">
-          <img src="https://drive.google.com/thumbnail?id=11ozfejVPVoAryjzdneTZ7NsqxLp-yy-L&sz=w1000" alt="تغطية فعالية — ورشة — Les Citoyens" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تغطية فعالية — ورشة</h3>
-          <p><strong>Les Citoyens</strong> · Event coverage</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1HUsIj1m7G0ei9x2gZkjnn9zkiG9YVCqF/view" target="_blank" rel="noopener noreferrer" aria-label="تغطية فعالية — لقاء — Les Citoyens">
-          <img src="https://drive.google.com/thumbnail?id=1HUsIj1m7G0ei9x2gZkjnn9zkiG9YVCqF&sz=w1000" alt="تغطية فعالية — لقاء — Les Citoyens" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تغطية فعالية — لقاء</h3>
-          <p><strong>Les Citoyens</strong> · Event coverage</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1f9XwMdj7jHquzrLJKz5Cw6a77HzJ1zZr/view" target="_blank" rel="noopener noreferrer" aria-label="تغطية شبابية — ورشة — TYLN">
-          <img src="https://drive.google.com/thumbnail?id=1f9XwMdj7jHquzrLJKz5Cw6a77HzJ1zZr&sz=w1000" alt="تغطية شبابية — ورشة — TYLN" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تغطية شبابية — ورشة</h3>
-          <p><strong>TYLN</strong> · Youth coverage</p>
-        </div>
-      </article>
-      <article class="card" data-cat="photo">
-        <a class="thumb" href="https://drive.google.com/file/d/1hvVJ4_DP6FZwO2MBna-Wg0lkcqDQgDED/view" target="_blank" rel="noopener noreferrer" aria-label="تغطية شبابية — نقاش — TYLN">
-          <img src="https://drive.google.com/thumbnail?id=1hvVJ4_DP6FZwO2MBna-Wg0lkcqDQgDED&sz=w1000" alt="تغطية شبابية — نقاش — TYLN" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">📸 تصوير</span>
-          <h3>تغطية شبابية — نقاش</h3>
-          <p><strong>TYLN</strong> · Youth coverage</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1dhvQO5YjCcf1b_69DzZD1TW72xuUsO2d/view" target="_blank" rel="noopener noreferrer" aria-label="ملصق مسابقة القراءة — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1dhvQO5YjCcf1b_69DzZD1TW72xuUsO2d&sz=w1000" alt="ملصق مسابقة القراءة — Fondation Nibras" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>ملصق مسابقة القراءة</h3>
-          <p><strong>Fondation Nibras</strong> · Competition poster</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1ONIVaklyItcIOvOIpFgToUFUcpPNxFpY/view" target="_blank" rel="noopener noreferrer" aria-label="غلاف كتاب — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1ONIVaklyItcIOvOIpFgToUFUcpPNxFpY&sz=w1000" alt="غلاف كتاب — Fondation Nibras" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>غلاف كتاب</h3>
-          <p><strong>Fondation Nibras</strong> · Book cover</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1kk6XMFbeho4W7H_-nV4VQ5YUhytM_o3t/view" target="_blank" rel="noopener noreferrer" aria-label="ملصق ملتقى التوجيه — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1kk6XMFbeho4W7H_-nV4VQ5YUhytM_o3t&sz=w1000" alt="ملصق ملتقى التوجيه — Fondation Nibras" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>ملصق ملتقى التوجيه</h3>
-          <p><strong>Fondation Nibras</strong> · Event poster</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1_EwtLjXWLSq7PNAyskWLxvRZfs-orFgl/view" target="_blank" rel="noopener noreferrer" aria-label="تصميم توعوي — مرض السل — Fondation Nibras">
-          <img src="https://drive.google.com/thumbnail?id=1_EwtLjXWLSq7PNAyskWLxvRZfs-orFgl&sz=w1000" alt="تصميم توعوي — مرض السل — Fondation Nibras" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>تصميم توعوي — مرض السل</h3>
-          <p><strong>Fondation Nibras</strong> · Awareness design</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1PisDtI8niv7ztQFMVsXm70ptkVuN0q26/view" target="_blank" rel="noopener noreferrer" aria-label="ملصق تكوينات المركز — Center Anass">
-          <img src="https://drive.google.com/thumbnail?id=1PisDtI8niv7ztQFMVsXm70ptkVuN0q26&sz=w1000" alt="ملصق تكوينات المركز — Center Anass" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>ملصق تكوينات المركز</h3>
-          <p><strong>Center Anass</strong> · Course poster</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1kbVlcHfT81vdhJqGRehfBCdQmmbZlrUM/view" target="_blank" rel="noopener noreferrer" aria-label="English Express — Center Anass">
-          <img src="https://drive.google.com/thumbnail?id=1kbVlcHfT81vdhJqGRehfBCdQmmbZlrUM&sz=w1000" alt="English Express — Center Anass" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>English Express</h3>
-          <p><strong>Center Anass</strong> · Course visual</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1PuID_JVFNii9Q8Eu_R8OsljMkvVaBThG/view" target="_blank" rel="noopener noreferrer" aria-label="ملصق التكوين المهني — Ausbildung — Center Anass">
-          <img src="https://drive.google.com/thumbnail?id=1PuID_JVFNii9Q8Eu_R8OsljMkvVaBThG&sz=w1000" alt="ملصق التكوين المهني — Ausbildung — Center Anass" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>ملصق التكوين المهني — Ausbildung</h3>
-          <p><strong>Center Anass</strong> · Ausbildung poster</p>
-        </div>
-      </article>
-      <article class="card" data-cat="design">
-        <a class="thumb" href="https://drive.google.com/file/d/1LJ13IBzH_bIaGyAnumZGnmqJYTVy16kH/view" target="_blank" rel="noopener noreferrer" aria-label="English Boost — Center Anass">
-          <img src="https://drive.google.com/thumbnail?id=1LJ13IBzH_bIaGyAnumZGnmqJYTVy16kH&sz=w1000" alt="English Boost — Center Anass" loading="lazy" decoding="async">
-        </a>
-        <div class="card-body">
-          <span class="badge">🎨 تصميم</span>
-          <h3>English Boost</h3>
-          <p><strong>Center Anass</strong> · Course visual</p>
-        </div>
-      </article>
-</div></section>
+<div class="grid" id="grid"></div></section>
 </main>
 <footer>
-<p class="hook">عندك مشروع؟ نحوّلوه لقصة كتشدّ العين.</p>
+<p class="hook" data-ar="عندك مشروع؟ نحوّلوه لقصة كتشدّ العين." data-en="Have a project? Let's turn it into a story that catches the eye.">عندك مشروع؟ نحوّلوه لقصة كتشدّ العين.</p>
 <p><a href="https://www.instagram.com/oussama.elbouqi/" target="_blank" rel="noopener noreferrer">Instagram @oussama.elbouqi</a> · <a href="https://www.instagram.com/obq.creative/" target="_blank" rel="noopener noreferrer">@obq.creative</a> · <a href="./">Portfolio</a> · <a href="https://www.linkedin.com/in/oussama-el-bouqi-4b578120a" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
-<p>© Oussama El Bouqi — أبني بالكود… وأحكي بالصورة 🎬</p>
+<p>© Oussama El Bouqi — <span data-ar="أبني بالكود… وأحكي بالصورة 🎬" data-en="I build with code… and tell stories in pictures 🎬">أبني بالكود… وأحكي بالصورة 🎬</span></p>
 </footer>
+
+<script type="application/json" id="works-fallback">[{"id": "1o6vHSA8JL_uiC97lp9bnofxB1VJpQf5U", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو ترويجي", "title_en": "Promotional video", "description_ar": "فيديو ترويجي للمؤسسة", "description_en": "Foundation promotional video", "cover_url": "https://drive.google.com/thumbnail?id=1o6vHSA8JL_uiC97lp9bnofxB1VJpQf5U&sz=w1000", "link_url": "https://drive.google.com/file/d/1o6vHSA8JL_uiC97lp9bnofxB1VJpQf5U/view", "duration": "1:13", "published": true, "order": 1}, {"id": "1aJww9w4eof6c5YA8QC49YNNSftwJYqq9", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو توعوي — مرض السل", "title_en": "Awareness video — Tuberculosis", "description_ar": "توعية صحية", "description_en": "Health awareness", "cover_url": "https://drive.google.com/thumbnail?id=1aJww9w4eof6c5YA8QC49YNNSftwJYqq9&sz=w1000", "link_url": "https://drive.google.com/file/d/1aJww9w4eof6c5YA8QC49YNNSftwJYqq9/view", "duration": "0:38", "published": true, "order": 2}, {"id": "1UhvKFUs8h-ygrXH9oLTBUMnZD20v9t-Z", "category": "video", "client": "Fondation Nibras", "title_ar": "النبراس — الخميسات", "title_en": "Nibras — Khémisset", "description_ar": "فيديو تعريفي", "description_en": "Introductory video", "cover_url": "https://drive.google.com/thumbnail?id=1UhvKFUs8h-ygrXH9oLTBUMnZD20v9t-Z&sz=w1000", "link_url": "https://drive.google.com/file/d/1UhvKFUs8h-ygrXH9oLTBUMnZD20v9t-Z/view", "duration": "1:23", "published": true, "order": 3}, {"id": "1Bk2LspNeiFvmivp4C6TSRgKUgfzIOwq7", "category": "video", "client": "Fondation Nibras", "title_ar": "مرض السل — سمير بزمات", "title_en": "Tuberculosis — Samir Bazmat", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "https://drive.google.com/thumbnail?id=1Bk2LspNeiFvmivp4C6TSRgKUgfzIOwq7&sz=w1000", "link_url": "https://drive.google.com/file/d/1Bk2LspNeiFvmivp4C6TSRgKUgfzIOwq7/view", "duration": "0:58", "published": true, "order": 4}, {"id": "137Fk5EpbmcXxv4eoreupLwHWwAGHOYJV", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديوهات — مرض السل", "title_en": "Videos — Tuberculosis", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "assets/showcase/covers/137Fk5EpbmcXxv4eoreupLwHWwAGHOYJV.svg", "link_url": "https://drive.google.com/file/d/137Fk5EpbmcXxv4eoreupLwHWwAGHOYJV/view", "duration": "11:04", "published": true, "order": 5}, {"id": "1p6y53p9FCAIix6ZtrOX-AyfFMZNPEx8u", "category": "video", "client": "Fondation Nibras", "title_ar": "حفل التخرج — شعبة الخياطة والفصالة", "title_en": "Graduation ceremony — Sewing & Tailoring", "description_ar": "تغطية حفل", "description_en": "Ceremony coverage", "cover_url": "assets/showcase/covers/1p6y53p9FCAIix6ZtrOX-AyfFMZNPEx8u.svg", "link_url": "https://drive.google.com/file/d/1p6y53p9FCAIix6ZtrOX-AyfFMZNPEx8u/view", "duration": "0:58", "published": true, "order": 6}, {"id": "13pWxoU89QJYhPOhVVuO0Bc57ZvAM_vla", "category": "video", "client": "Fondation Nibras", "title_ar": "تغطية ميدانية — مؤسسة تعليمية", "title_en": "On-site coverage — School", "description_ar": "تغطية ميدانية", "description_en": "Field coverage", "cover_url": "https://drive.google.com/thumbnail?id=13pWxoU89QJYhPOhVVuO0Bc57ZvAM_vla&sz=w1000", "link_url": "https://drive.google.com/file/d/13pWxoU89QJYhPOhVVuO0Bc57ZvAM_vla/view", "duration": "1:18", "published": true, "order": 7}, {"id": "1h_-QRxN5Jj3x-LKHomHcw2wjHkVDk8iw", "category": "video", "client": "Fondation Nibras", "title_ar": "الاجتماع المحلي للتنسيق والتشاور — الاستجابة لمرض السل", "title_en": "Local coordination meeting — Tuberculosis response", "description_ar": "تغطية اجتماع", "description_en": "Meeting coverage", "cover_url": "https://drive.google.com/thumbnail?id=1h_-QRxN5Jj3x-LKHomHcw2wjHkVDk8iw&sz=w1000", "link_url": "https://drive.google.com/file/d/1h_-QRxN5Jj3x-LKHomHcw2wjHkVDk8iw/view", "duration": "1:03", "published": true, "order": 8}, {"id": "1gDbAPPr7BrZYsyQJ2xrH8Hu0wnRRyMLc", "category": "video", "client": "Fondation Nibras", "title_ar": "تغطية ميدانية — ساحة المؤسسة", "title_en": "On-site coverage — Courtyard", "description_ar": "تغطية ميدانية", "description_en": "Field coverage", "cover_url": "https://drive.google.com/thumbnail?id=1gDbAPPr7BrZYsyQJ2xrH8Hu0wnRRyMLc&sz=w1000", "link_url": "https://drive.google.com/file/d/1gDbAPPr7BrZYsyQJ2xrH8Hu0wnRRyMLc/view", "duration": "0:32", "published": true, "order": 9}, {"id": "1K7gMEhr3MYztk59OldxNU9wpDxN_jWic", "category": "video", "client": "Fondation Nibras", "title_ar": "حفل التخرج — فوج الخياطة", "title_en": "Graduation ceremony — Sewing cohort", "description_ar": "تغطية حفل", "description_en": "Ceremony coverage", "cover_url": "assets/showcase/covers/1K7gMEhr3MYztk59OldxNU9wpDxN_jWic.svg", "link_url": "https://drive.google.com/file/d/1K7gMEhr3MYztk59OldxNU9wpDxN_jWic/view", "duration": "0:27", "published": true, "order": 10}, {"id": "1NBVfGB72yz-PbOUo19v56goAx0K4Q4Q7", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو — Fondation Nibras", "title_en": "Video — Fondation Nibras", "description_ar": "فيديو للمؤسسة", "description_en": "Foundation video", "cover_url": "assets/showcase/covers/1NBVfGB72yz-PbOUo19v56goAx0K4Q4Q7.svg", "link_url": "https://drive.google.com/file/d/1NBVfGB72yz-PbOUo19v56goAx0K4Q4Q7/view", "duration": "2:18", "published": true, "order": 11}, {"id": "1eVUnDKEeHPs9MyyBFo7bdKPw3ympsK0r", "category": "video", "client": "Fondation Nibras", "title_ar": "رمضان كريم — حفل إفطار وحناء", "title_en": "Ramadan — Iftar & Henna celebration", "description_ar": "نشاط رمضاني", "description_en": "Ramadan activity", "cover_url": "https://drive.google.com/thumbnail?id=1eVUnDKEeHPs9MyyBFo7bdKPw3ympsK0r&sz=w1000", "link_url": "https://drive.google.com/file/d/1eVUnDKEeHPs9MyyBFo7bdKPw3ympsK0r/view", "duration": "1:45", "published": true, "order": 12}, {"id": "1nqtEe-oFq8EXKhhA3D_82Bb9O5iFlLq_", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو — Fondation Nibras", "title_en": "Video — Fondation Nibras", "description_ar": "فيديو للمؤسسة", "description_en": "Foundation video", "cover_url": "assets/showcase/covers/1nqtEe-oFq8EXKhhA3D_82Bb9O5iFlLq_.svg", "link_url": "https://drive.google.com/file/d/1nqtEe-oFq8EXKhhA3D_82Bb9O5iFlLq_/view", "duration": "1:46", "published": true, "order": 13}, {"id": "1f1sPi0K6-mNHr2QXwVoLfX8JKuCiRyq3", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو — Fondation Nibras", "title_en": "Video — Fondation Nibras", "description_ar": "فيديو للمؤسسة", "description_en": "Foundation video", "cover_url": "assets/showcase/covers/1f1sPi0K6-mNHr2QXwVoLfX8JKuCiRyq3.svg", "link_url": "https://drive.google.com/file/d/1f1sPi0K6-mNHr2QXwVoLfX8JKuCiRyq3/view", "duration": "1:12", "published": true, "order": 14}, {"id": "1DWAmaE_ojH9wImlhwAdR4QMl2RLz0t2R", "category": "video", "client": "Fondation Nibras", "title_ar": "مؤسسة النبراس للتنمية", "title_en": "Fondation Nibras for Development", "description_ar": "فيديو تعريفي", "description_en": "Introductory video", "cover_url": "assets/showcase/covers/1DWAmaE_ojH9wImlhwAdR4QMl2RLz0t2R.svg", "link_url": "https://drive.google.com/file/d/1DWAmaE_ojH9wImlhwAdR4QMl2RLz0t2R/view", "duration": "1:35", "published": true, "order": 15}, {"id": "1ihWaWY4aYRKYh3u-s3-wwu0Oambw33x5", "category": "video", "client": "Fondation Nibras", "title_ar": "مؤسسة النبراس للتنمية 1", "title_en": "Fondation Nibras for Development 1", "description_ar": "فيديو تعريفي", "description_en": "Introductory video", "cover_url": "https://drive.google.com/thumbnail?id=1ihWaWY4aYRKYh3u-s3-wwu0Oambw33x5&sz=w1000", "link_url": "https://drive.google.com/file/d/1ihWaWY4aYRKYh3u-s3-wwu0Oambw33x5/view", "duration": "1:03", "published": true, "order": 16}, {"id": "1Hej9y7ueGxhTNE3Ndo_1kXhoTrtwtmyW", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو — العمل على الحاسوب", "title_en": "Video — Working on computer", "description_ar": "لقطات عمل", "description_en": "Work footage", "cover_url": "https://drive.google.com/thumbnail?id=1Hej9y7ueGxhTNE3Ndo_1kXhoTrtwtmyW&sz=w1000", "link_url": "https://drive.google.com/file/d/1Hej9y7ueGxhTNE3Ndo_1kXhoTrtwtmyW/view", "duration": "1:08", "published": true, "order": 17}, {"id": "1dgPXt2ugih5VLF54yKi931HHrjZ-WpUT", "category": "video", "client": "Fondation Nibras", "title_ar": "فيديو — Fondation Nibras", "title_en": "Video — Fondation Nibras", "description_ar": "فيديو للمؤسسة", "description_en": "Foundation video", "cover_url": "assets/showcase/covers/1dgPXt2ugih5VLF54yKi931HHrjZ-WpUT.svg", "link_url": "https://drive.google.com/file/d/1dgPXt2ugih5VLF54yKi931HHrjZ-WpUT/view", "duration": "0:43", "published": true, "order": 18}, {"id": "1w2ODcPfHF0KiNERhtHVtIOoiKVhwsW4M", "category": "video", "client": "Fondation Nibras", "title_ar": "مرض السل — د. فؤاد خرماز", "title_en": "Tuberculosis — Dr Fouad Kharmaz", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "https://drive.google.com/thumbnail?id=1w2ODcPfHF0KiNERhtHVtIOoiKVhwsW4M&sz=w1000", "link_url": "https://drive.google.com/file/d/1w2ODcPfHF0KiNERhtHVtIOoiKVhwsW4M/view", "duration": "0:35", "published": true, "order": 19}, {"id": "1LeJEs8GhgEDXYs8lnW4IP_GwamA3W0Qd", "category": "video", "client": "Fondation Nibras", "title_ar": "مرض السل — د. لغليد منعم", "title_en": "Tuberculosis — Dr Laghlid Monaim", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "https://drive.google.com/thumbnail?id=1LeJEs8GhgEDXYs8lnW4IP_GwamA3W0Qd&sz=w1000", "link_url": "https://drive.google.com/file/d/1LeJEs8GhgEDXYs8lnW4IP_GwamA3W0Qd/view", "duration": "0:57", "published": true, "order": 20}, {"id": "1kdoRYmxN0GnW7_1_uTRzUU6Ny8VFv4cu", "category": "video", "client": "Fondation Nibras", "title_ar": "مرض السل — د. مريم فلا", "title_en": "Tuberculosis — Dr Meryem Falla", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "https://drive.google.com/thumbnail?id=1kdoRYmxN0GnW7_1_uTRzUU6Ny8VFv4cu&sz=w1000", "link_url": "https://drive.google.com/file/d/1kdoRYmxN0GnW7_1_uTRzUU6Ny8VFv4cu/view", "duration": "6:47", "published": true, "order": 21}, {"id": "1Z2OrqusK0_2X-PWkwNSPY1CuAFW1pZ30", "category": "video", "client": "Fondation Nibras", "title_ar": "مرض السل — بامو محمد", "title_en": "Tuberculosis — Bamo Mohamed", "description_ar": "سلسلة la tuberculose", "description_en": "La tuberculose series", "cover_url": "https://drive.google.com/thumbnail?id=1Z2OrqusK0_2X-PWkwNSPY1CuAFW1pZ30&sz=w1000", "link_url": "https://drive.google.com/file/d/1Z2OrqusK0_2X-PWkwNSPY1CuAFW1pZ30/view", "duration": "1:00", "published": true, "order": 22}, {"id": "1S7nuR7uYTRinEyjMsGNnUmwr7Z-XLIkR", "category": "video", "client": "TYLN", "title_ar": "فيلم شبابي — الجزء 1", "title_en": "Youth film — Part 1", "description_ar": "فيلم شبابي", "description_en": "Youth film", "cover_url": "https://drive.google.com/thumbnail?id=1S7nuR7uYTRinEyjMsGNnUmwr7Z-XLIkR&sz=w1000", "link_url": "https://drive.google.com/file/d/1S7nuR7uYTRinEyjMsGNnUmwr7Z-XLIkR/view", "duration": "1:06", "published": true, "order": 23}, {"id": "1nYoO4JGSzJNi7gBUSlcSb-9_r0ZUK02X", "category": "video", "client": "TYLN", "title_ar": "فيلم شبابي — الجزء 2", "title_en": "Youth film — Part 2", "description_ar": "فيلم شبابي", "description_en": "Youth film", "cover_url": "https://drive.google.com/thumbnail?id=1nYoO4JGSzJNi7gBUSlcSb-9_r0ZUK02X&sz=w1000", "link_url": "https://drive.google.com/file/d/1nYoO4JGSzJNi7gBUSlcSb-9_r0ZUK02X/view", "duration": "1:17", "published": true, "order": 24}, {"id": "1qwp7PvrM9djI8BZcrov-fhdBwqvfR7Hq", "category": "video", "client": "LIK Initiative", "title_ar": "LIK Space — قافلة بسمة", "title_en": "LIK Space — Basma Caravan", "description_ar": "تغطية قافلة", "description_en": "Caravan coverage", "cover_url": "https://drive.google.com/thumbnail?id=1qwp7PvrM9djI8BZcrov-fhdBwqvfR7Hq&sz=w1000", "link_url": "https://drive.google.com/file/d/1qwp7PvrM9djI8BZcrov-fhdBwqvfR7Hq/view", "duration": "0:51", "published": true, "order": 25}, {"id": "1K3nojscJq5hD0MGoAit0vu5wdnTy9WYO", "category": "video", "client": "Les Citoyens", "title_ar": "فيلم حركة المواطنون", "title_en": "Les Citoyens movement film", "description_ar": "فيلم مجتمعي", "description_en": "Community film", "cover_url": "https://drive.google.com/thumbnail?id=1K3nojscJq5hD0MGoAit0vu5wdnTy9WYO&sz=w1000", "link_url": "https://drive.google.com/file/d/1K3nojscJq5hD0MGoAit0vu5wdnTy9WYO/view", "duration": "1:05", "published": true, "order": 26}, {"id": "1KT4J01lLZkBgplHpK-uo3ideHZBJiN0R", "category": "video", "client": "Center Anass", "title_ar": "فيديو المركز — ACL", "title_en": "Centre video — ACL", "description_ar": "فيديو المركز", "description_en": "Centre video", "cover_url": "https://drive.google.com/thumbnail?id=1KT4J01lLZkBgplHpK-uo3ideHZBJiN0R&sz=w1000", "link_url": "https://drive.google.com/file/d/1KT4J01lLZkBgplHpK-uo3ideHZBJiN0R/view", "duration": "0:12", "published": true, "order": 27}, {"id": "1A2FxPZ8i2tAOQEK4lIHt_IdEnrvVBRE6", "category": "video", "client": "TYLN", "title_ar": "فيلم شبابي — الجزء 3", "title_en": "Youth film — Part 3", "description_ar": "فيلم شبابي", "description_en": "Youth film", "cover_url": "https://drive.google.com/thumbnail?id=1A2FxPZ8i2tAOQEK4lIHt_IdEnrvVBRE6&sz=w1000", "link_url": "https://drive.google.com/file/d/1A2FxPZ8i2tAOQEK4lIHt_IdEnrvVBRE6/view", "duration": "0:58", "published": true, "order": 28}, {"id": "1IEzYNrGKfeNgwmq3ZQ5ZxvboFTulQm0p", "category": "photo", "client": "ACTF", "title_ar": "تصوير رياضي — تدريب", "title_en": "Sports photography — Training", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1IEzYNrGKfeNgwmq3ZQ5ZxvboFTulQm0p&sz=w1000", "link_url": "https://drive.google.com/file/d/1IEzYNrGKfeNgwmq3ZQ5ZxvboFTulQm0p/view", "duration": "", "published": true, "order": 29}, {"id": "1E5JoqdoGsK0H8xQxLx7aqsCKnvpZ4j76", "category": "photo", "client": "ACTF", "title_ar": "تصوير رياضي — حركة", "title_en": "Sports photography — Action", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1E5JoqdoGsK0H8xQxLx7aqsCKnvpZ4j76&sz=w1000", "link_url": "https://drive.google.com/file/d/1E5JoqdoGsK0H8xQxLx7aqsCKnvpZ4j76/view", "duration": "", "published": true, "order": 30}, {"id": "1kNy-Z3GbKffLfIIbim0mV9uzU0E5YRgx", "category": "photo", "client": "ACTF", "title_ar": "تصوير رياضي — لحظات", "title_en": "Sports photography — Moments", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1kNy-Z3GbKffLfIIbim0mV9uzU0E5YRgx&sz=w1000", "link_url": "https://drive.google.com/file/d/1kNy-Z3GbKffLfIIbim0mV9uzU0E5YRgx/view", "duration": "", "published": true, "order": 31}, {"id": "1xHjO5iAJ2A0CvtMqAsZF3kOnbnJ_ouoF", "category": "photo", "client": "ACTF", "title_ar": "تصوير رياضي — بورتريه حركي", "title_en": "Sports photography — Action portrait", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1xHjO5iAJ2A0CvtMqAsZF3kOnbnJ_ouoF&sz=w1000", "link_url": "https://drive.google.com/file/d/1xHjO5iAJ2A0CvtMqAsZF3kOnbnJ_ouoF/view", "duration": "", "published": true, "order": 32}, {"id": "11ozfejVPVoAryjzdneTZ7NsqxLp-yy-L", "category": "photo", "client": "Les Citoyens", "title_ar": "تغطية فعالية — ورشة", "title_en": "Event coverage — Workshop", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=11ozfejVPVoAryjzdneTZ7NsqxLp-yy-L&sz=w1000", "link_url": "https://drive.google.com/file/d/11ozfejVPVoAryjzdneTZ7NsqxLp-yy-L/view", "duration": "", "published": true, "order": 33}, {"id": "1HUsIj1m7G0ei9x2gZkjnn9zkiG9YVCqF", "category": "photo", "client": "Les Citoyens", "title_ar": "تغطية فعالية — لقاء", "title_en": "Event coverage — Meeting", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1HUsIj1m7G0ei9x2gZkjnn9zkiG9YVCqF&sz=w1000", "link_url": "https://drive.google.com/file/d/1HUsIj1m7G0ei9x2gZkjnn9zkiG9YVCqF/view", "duration": "", "published": true, "order": 34}, {"id": "1f9XwMdj7jHquzrLJKz5Cw6a77HzJ1zZr", "category": "photo", "client": "TYLN", "title_ar": "تغطية شبابية — ورشة", "title_en": "Youth coverage — Workshop", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1f9XwMdj7jHquzrLJKz5Cw6a77HzJ1zZr&sz=w1000", "link_url": "https://drive.google.com/file/d/1f9XwMdj7jHquzrLJKz5Cw6a77HzJ1zZr/view", "duration": "", "published": true, "order": 35}, {"id": "1hvVJ4_DP6FZwO2MBna-Wg0lkcqDQgDED", "category": "photo", "client": "TYLN", "title_ar": "تغطية شبابية — نقاش", "title_en": "Youth coverage — Discussion", "description_ar": "تصوير", "description_en": "Photography", "cover_url": "https://drive.google.com/thumbnail?id=1hvVJ4_DP6FZwO2MBna-Wg0lkcqDQgDED&sz=w1000", "link_url": "https://drive.google.com/file/d/1hvVJ4_DP6FZwO2MBna-Wg0lkcqDQgDED/view", "duration": "", "published": true, "order": 36}, {"id": "1dhvQO5YjCcf1b_69DzZD1TW72xuUsO2d", "category": "design", "client": "Fondation Nibras", "title_ar": "ملصق مسابقة القراءة", "title_en": "Reading competition poster", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1dhvQO5YjCcf1b_69DzZD1TW72xuUsO2d&sz=w1000", "link_url": "https://drive.google.com/file/d/1dhvQO5YjCcf1b_69DzZD1TW72xuUsO2d/view", "duration": "", "published": true, "order": 37}, {"id": "1ONIVaklyItcIOvOIpFgToUFUcpPNxFpY", "category": "design", "client": "Fondation Nibras", "title_ar": "غلاف كتاب", "title_en": "Book cover", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1ONIVaklyItcIOvOIpFgToUFUcpPNxFpY&sz=w1000", "link_url": "https://drive.google.com/file/d/1ONIVaklyItcIOvOIpFgToUFUcpPNxFpY/view", "duration": "", "published": true, "order": 38}, {"id": "1kk6XMFbeho4W7H_-nV4VQ5YUhytM_o3t", "category": "design", "client": "Fondation Nibras", "title_ar": "ملصق ملتقى التوجيه", "title_en": "Guidance forum poster", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1kk6XMFbeho4W7H_-nV4VQ5YUhytM_o3t&sz=w1000", "link_url": "https://drive.google.com/file/d/1kk6XMFbeho4W7H_-nV4VQ5YUhytM_o3t/view", "duration": "", "published": true, "order": 39}, {"id": "1_EwtLjXWLSq7PNAyskWLxvRZfs-orFgl", "category": "design", "client": "Fondation Nibras", "title_ar": "تصميم توعوي — مرض السل", "title_en": "Awareness design — Tuberculosis", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1_EwtLjXWLSq7PNAyskWLxvRZfs-orFgl&sz=w1000", "link_url": "https://drive.google.com/file/d/1_EwtLjXWLSq7PNAyskWLxvRZfs-orFgl/view", "duration": "", "published": true, "order": 40}, {"id": "1PisDtI8niv7ztQFMVsXm70ptkVuN0q26", "category": "design", "client": "Center Anass", "title_ar": "ملصق تكوينات المركز", "title_en": "Centre courses poster", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1PisDtI8niv7ztQFMVsXm70ptkVuN0q26&sz=w1000", "link_url": "https://drive.google.com/file/d/1PisDtI8niv7ztQFMVsXm70ptkVuN0q26/view", "duration": "", "published": true, "order": 41}, {"id": "1kbVlcHfT81vdhJqGRehfBCdQmmbZlrUM", "category": "design", "client": "Center Anass", "title_ar": "English Express", "title_en": "English Express", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1kbVlcHfT81vdhJqGRehfBCdQmmbZlrUM&sz=w1000", "link_url": "https://drive.google.com/file/d/1kbVlcHfT81vdhJqGRehfBCdQmmbZlrUM/view", "duration": "", "published": true, "order": 42}, {"id": "1PuID_JVFNii9Q8Eu_R8OsljMkvVaBThG", "category": "design", "client": "Center Anass", "title_ar": "ملصق التكوين المهني — Ausbildung", "title_en": "Vocational training poster — Ausbildung", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1PuID_JVFNii9Q8Eu_R8OsljMkvVaBThG&sz=w1000", "link_url": "https://drive.google.com/file/d/1PuID_JVFNii9Q8Eu_R8OsljMkvVaBThG/view", "duration": "", "published": true, "order": 43}, {"id": "1LJ13IBzH_bIaGyAnumZGnmqJYTVy16kH", "category": "design", "client": "Center Anass", "title_ar": "English Boost", "title_en": "English Boost", "description_ar": "تصميم", "description_en": "Design", "cover_url": "https://drive.google.com/thumbnail?id=1LJ13IBzH_bIaGyAnumZGnmqJYTVy16kH&sz=w1000", "link_url": "https://drive.google.com/file/d/1LJ13IBzH_bIaGyAnumZGnmqJYTVy16kH/view", "duration": "", "published": true, "order": 44}]</script>
 <script>
-document.querySelectorAll('.filter').forEach(function(btn){
-  btn.addEventListener('click',function(){
-    document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active')});
-    btn.classList.add('active');
-    var f=btn.getAttribute('data-filter');
+(function(){
+  var lang='ar', works=[];
+  var LABELS={video:{ar:'🎬 فيديو / UGC',en:'🎬 Video / UGC'},photo:{ar:'📸 تصوير',en:'📸 Photography'},design:{ar:'🎨 تصميم',en:'🎨 Design'}};
+  function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
+  function render(){
+    var pub=works.filter(function(w){return w.published;}).sort(function(a,b){return (a.order||0)-(b.order||0);});
+    var counts={all:pub.length,video:0,photo:0,design:0};
+    pub.forEach(function(w){counts[w.category]++;});
+    var lead=document.getElementById('works-lead');
+    lead.textContent=(lang==='ar')
+      ? counts.all+' عمل: '+counts.video+' فيديو (منهم كل فيديوهات Fondation Nibras)، '+counts.photo+' صور و'+counts.design+' تصاميم. اضغط على أي عمل باش تشوفو كامل.'
+      : counts.all+' works: '+counts.video+' videos (including all Fondation Nibras videos), '+counts.photo+' photos and '+counts.design+' designs. Tap any work to view it in full.';
+    var names={all:{ar:'الكل',en:'All'},video:{ar:'🎬 فيديو',en:'🎬 Video'},photo:{ar:'📸 تصوير',en:'📸 Photography'},design:{ar:'🎨 تصميم',en:'🎨 Design'}};
+    document.querySelectorAll('.filter').forEach(function(b){
+      var f=b.getAttribute('data-filter');
+      b.textContent=names[f][lang]+' ('+counts[f]+')';
+    });
+    document.getElementById('grid').innerHTML=pub.map(function(w){
+      var title=w['title_'+lang]||w.title_ar||'', desc=w['description_'+lang]||w.description_ar||'';
+      var cover=w.category==='video'
+        ? '<span class="cover-grad"></span><span class="play" aria-hidden="true">▶</span>'
+          +(w.duration?'<span class="duration">'+esc(w.duration)+'</span>':'')
+          +'<span class="cover-text"><strong>'+esc(w.client)+'</strong><span>'+esc(title)+'</span></span>'
+        : '';
+      return '<article class="card" data-cat="'+esc(w.category)+'">'
+        +'<a class="thumb" href="'+esc(w.link_url)+'" target="_blank" rel="noopener noreferrer" aria-label="'+esc(title)+' — '+esc(w.client)+'">'
+        +'<img src="'+esc(w.cover_url)+'" alt="'+esc(title)+' — '+esc(w.client)+'" loading="lazy" decoding="async">'+cover+'</a>'
+        +'<div class="card-body"><span class="badge">'+LABELS[w.category][lang]+'</span>'
+        +'<h3>'+esc(title)+'</h3><p><strong>'+esc(w.client)+'</strong> · '+esc(desc)+'</p></div></article>';
+    }).join('');
+    applyFilter();
+  }
+  function applyFilter(){
+    var active=document.querySelector('.filter.active');
+    var f=active?active.getAttribute('data-filter'):'all';
     document.querySelectorAll('.card').forEach(function(card){
       card.classList.toggle('hidden', f!=='all' && card.getAttribute('data-cat')!==f);
     });
+  }
+  function setLang(l){
+    lang=l;
+    document.documentElement.lang=l;
+    document.documentElement.dir=(l==='ar')?'rtl':'ltr';
+    document.title=(l==='ar')?'أعمالي | My Work — Oussama El Bouqi':'My Work | أعمالي — Oussama El Bouqi';
+    document.querySelectorAll('[data-ar]').forEach(function(el){
+      var t=el.getAttribute('data-'+l); if(t!==null) el.textContent=t;
+    });
+    document.getElementById('lang-ar').classList.toggle('active',l==='ar');
+    document.getElementById('lang-en').classList.toggle('active',l==='en');
+    try{localStorage.setItem('showcase-lang',l);}catch(e){}
+    render();
+  }
+  document.getElementById('lang-ar').addEventListener('click',function(){setLang('ar');});
+  document.getElementById('lang-en').addEventListener('click',function(){setLang('en');});
+  document.querySelectorAll('.filter').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      document.querySelectorAll('.filter').forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active'); applyFilter();
+    });
   });
-});
+  var saved=null; try{saved=localStorage.getItem('showcase-lang');}catch(e){}
+  if(saved==='en') lang='en';
+  function start(data){ works=data; setLang(lang); }
+  fetch('assets/showcase/works.json',{cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(start)
+    .catch(function(){ start(JSON.parse(document.getElementById('works-fallback').textContent)); });
+})();
 </script>
 </body></html>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f172a"/><stop offset="1" stop-color="#1e3a8a"/></linearGradient></defs>
+<rect width="800" height="1000" fill="url(#g)"/>
+<circle cx="730" cy="60" r="260" fill="#f59e0b" opacity="0.28"/>
+<circle cx="30" cy="920" r="230" fill="#2563eb" opacity="0.35"/>
+<rect y="986" width="800" height="14" fill="#f59e0b"/>
+<style>.client{font:700 40px system-ui,Arial,sans-serif;fill:#fbbf24;text-anchor:middle}
+.ar{font:800 58px system-ui,Tahoma,Arial,sans-serif;fill:#ffffff;text-anchor:middle}
+.en{font:400 36px system-ui,Arial,sans-serif;fill:#bfdbfe;text-anchor:middle}
+.tag{font:700 34px system-ui,Arial,sans-serif;fill:#ffffff;text-anchor:middle}</style>
+<text x="400" y="170" class="client">Fondation Nibras</text>
+<text x="400" y="330" class="ar">حفل التخرج — شعبة</text><text x="400" y="408" class="ar">الخياطة والفصالة</text><text x="400" y="512" class="en">Graduation ceremony — Sewing &amp;</text><text x="400" y="558" class="en">Tailoring</text>
+<text x="400" y="905" class="tag">UGC VIDEO</text>
+</svg>
