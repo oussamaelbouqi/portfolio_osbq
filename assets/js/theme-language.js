@@ -106,6 +106,10 @@ class LanguageManager {
         
         // Experience
         'exp.title': 'Experience',
+        'exp.creative.title': "Freelance Photographer, UGC Video Editor & Designer",
+        'exp.creative.role': "Self-employed · Jan 2023 – Present",
+        'exp.creative.location': "Tiflet, Morocco",
+        'exp.creative.desc': "Started in 2023 as a volunteer photographer while studying software development, then moved into freelance content creation: event and activity photography, promotional and social-media videos (UGC, reels, event coverage) edited with CapCut, and social-media posts and posters designed with Canva for associations and local organizations, including Fondation Nibras, Les Citoyens, TYLN, LIK Initiative, Center Anass and ACTF. Available for freelance photography, video and design work.",
         'exp.techboy.title': 'TECHBOY',
         'exp.techboy.role': 'Final Project',
         'exp.techboy.location': 'Tiflet, Morocco',
@@ -275,6 +279,10 @@ class LanguageManager {
         
         // Experience
         'exp.title': 'الخبرات',
+        'exp.creative.title': "مصور ومحرر فيديوهات UGC ومصمم حر",
+        'exp.creative.role': "عمل حر · يناير 2023 – حتى الآن",
+        'exp.creative.location': "تيفلت، المغرب",
+        'exp.creative.desc': "بدأت في 2023 كمصور متطوع أثناء دراستي لتطوير البرمجيات، ثم انتقلت إلى صناعة المحتوى الحر: تصوير الفعاليات والأنشطة، وفيديوهات ترويجية وفيديوهات لوسائل التواصل الاجتماعي (UGC وريلز وتغطية الفعاليات) أحررها بـ CapCut، ومنشورات وملصقات لوسائل التواصل الاجتماعي أصممها بـ Canva لجمعيات ومنظمات محلية، من بينها مؤسسة نبراس وLes Citoyens وTYLN وLIK Initiative وCenter Anass وACTF. متاح لأعمال حرة في التصوير والفيديو والتصميم.",
         'exp.techboy.title': 'TECHBOY',
         'exp.techboy.role': 'مشروع نهاية الدراسة',
         'exp.techboy.location': 'تيفلت، المغرب',
@@ -443,6 +451,10 @@ class LanguageManager {
         
         // Experience
         'exp.title': 'Expériences',
+        'exp.creative.title': "Photographe, monteur vidéo UGC et designer freelance",
+        'exp.creative.role': "Indépendant · Janv. 2023 – Aujourd’hui",
+        'exp.creative.location': "Tiflet, Maroc",
+        'exp.creative.desc': "J’ai commencé en 2023 comme photographe bénévole pendant mes études en développement informatique, puis je me suis lancé dans la création de contenu en freelance : photographie d’événements et d’activités, vidéos promotionnelles et pour les réseaux sociaux (UGC, reels, couverture d’événements) montées avec CapCut, et publications et affiches pour les réseaux sociaux conçues avec Canva pour des associations et des organisations locales, notamment la Fondation Nibras, Les Citoyens, TYLN, LIK Initiative, Center Anass et ACTF. Disponible pour des missions freelance en photographie, vidéo et design.",
         'exp.techboy.title': 'TECHBOY',
         'exp.techboy.role': 'Projet de fin d\'\u00e9tudes',
         'exp.techboy.location': 'Tiflet, Maroc',
@@ -611,6 +623,10 @@ class LanguageManager {
         
         // Experience
         'exp.title': 'Erfahrungen',
+        'exp.creative.title': "Freier Fotograf, UGC-Videoeditor & Designer",
+        'exp.creative.role': "Selbstständig · Jan. 2023 – heute",
+        'exp.creative.location': "Tiflet, Marokko",
+        'exp.creative.desc': "Ich begann 2023 als ehrenamtlicher Fotograf während meines Studiums der Softwareentwicklung und wechselte dann in die freiberufliche Content-Erstellung: Event- und Aktivitätsfotografie, Werbe- und Social-Media-Videos (UGC, Reels, Eventberichterstattung), geschnitten mit CapCut, sowie Social-Media-Beiträge und Plakate, gestaltet mit Canva für Vereine und lokale Organisationen, darunter Fondation Nibras, Les Citoyens, TYLN, LIK Initiative, Center Anass und ACTF. Verfügbar für freiberufliche Fotografie-, Video- und Designarbeiten.",
         'exp.techboy.title': 'TECHBOY',
         'exp.techboy.role': 'Abschlussprojekt',
         'exp.techboy.location': 'Tiflet, Marokko',
