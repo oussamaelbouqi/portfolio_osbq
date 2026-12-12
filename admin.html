@@ -95,17 +95,26 @@ ol{margin:6px 0;padding-inline-start:22px} code{background:#f1f5f9;padding:1px 7
 <input id="search" placeholder="🔎 قلب بالعنوان أو الزبون…">
 <select id="filter-cat"><option value="all">كل الأنواع</option><option value="video">🎬 فيديو</option><option value="photo">📸 تصوير</option><option value="design">🎨 تصميم</option></select>
 <select id="filter-pub"><option value="all">المنشور والمخفي</option><option value="pub">المنشور فقط</option><option value="unpub">المخفي فقط</option></select>
+<select id="filter-client"><option value="all">كل الزبناء</option></select>
+</div>
+<div class="row" style="margin-top:12px">
+<button class="small" id="sel-all">☑️ حدّد الظاهرين</button>
+<button class="small" id="sel-none">⬜ إلغاء التحديد</button>
+<button class="small" id="bulk-show">👁️ إظهار المحدد</button>
+<button class="small" id="bulk-hide">🚫 إخفاء المحدد</button>
+<button class="small danger" id="bulk-del">🗑️ حذف المحدد</button>
+<span class="muted small" id="sel-count"></span>
 </div>
 </section>
 
-<div id="list"></div>
+<div id="list"></div><div style="text-align:center"><button id="admin-more">عرض المزيد</button></div>
 </main>
 
 <script>
 (function(){
 'use strict';
 var REPO='oussamaelbouqi/portfolio_osbq', BRANCH='main', PATH='assets/showcase/works.json';
-var works=[], uploads={}; // id -> {dataUrl, ext}
+var works=[], uploads={}, selected={}, adminLimit=60; // id -> {dataUrl, ext}
 var $=function(id){return document.getElementById(id);};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 function status(msg){var el=$('status');el.style.display='block';el.textContent=msg;}
@@ -129,6 +138,7 @@ function cardHtml(w){
   +'<div><div class="preview"><img src="'+esc(cover)+'" alt="">'
   +(isVideo?'<span class="grad"></span><span class="play">▶</span><span class="ct"><strong>'+esc(w.client)+'</strong><span>'+esc(w.title_ar)+'</span></span>':'')
   +'</div>'
+  +'<label class="switch" style="margin-top:10px"><input type="checkbox" class="sel" '+(selected[w.id]?'checked':'')+'> تحديد</label>'
   +'<label class="switch" style="margin-top:10px"><input type="checkbox" data-f="published" '+(w.published?'checked':'')+'> '+(w.published?'✅ منشور':'🚫 مخفي')+'</label>'
   +'<div class="row" style="margin-top:8px"><button class="small" data-act="up">⬆️ طلّع</button><button class="small" data-act="down">⬇️ نزّل</button></div>'
   +'<div class="row" style="margin-top:8px"><button class="small" data-act="dup">📄 نسخ</button><button class="small danger" data-act="del">🗑️ حذف</button></div>'
@@ -150,15 +160,24 @@ function cardHtml(w){
   +'</div></article>';
 }
 function render(){
-  var q=$('search').value.trim().toLowerCase(), cat=$('filter-cat').value, pub=$('filter-pub').value;
+  var q=$('search').value.trim().toLowerCase(), cat=$('filter-cat').value, pub=$('filter-pub').value, cli=$('filter-client').value;
   var list=sorted().filter(function(w){
     if(cat!=='all'&&w.category!==cat)return false;
     if(pub==='pub'&&!w.published)return false;
     if(pub==='unpub'&&w.published)return false;
+    if(cli!=='all'&&w.client!==cli)return false;
     if(q&&((w.title_ar+' '+w.title_en+' '+w.client).toLowerCase().indexOf(q)===-1))return false;
     return true;
   });
-  $('list').innerHTML=list.map(cardHtml).join('')||'<p class="muted">ما كاين حتى عمل مطابق.</p>';
+  window._visibleIds=list.map(function(w){return w.id;});
+  $('list').innerHTML=list.slice(0,adminLimit).map(cardHtml).join('')||'<p class="muted">ما كاين حتى عمل مطابق.</p>';
+  $('admin-more').style.display=list.length>adminLimit?'inline-block':'none';
+  $('admin-more').textContent='عرض المزيد ('+Math.min(adminLimit,list.length)+' / '+list.length+')';
+  var selN=Object.keys(selected).filter(function(k){return selected[k];}).length;
+  $('sel-count').textContent=selN?('محدد: '+selN):'';
+  var clients=[...new Set(works.map(function(w){return w.client;}))].sort();
+  var fc=$('filter-client'), cur=fc.value;
+  fc.innerHTML='<option value="all">كل الزبناء</option>'+clients.map(function(c){return '<option'+(c===cur?' selected':'')+'>'+esc(c)+'</option>';}).join('');
   var pubCount=works.filter(function(w){return w.published;}).length;
   $('counts').textContent='— '+works.length+' عمل ('+pubCount+' منشور، '+(works.length-pubCount)+' مخفي)';
 }
@@ -190,6 +209,7 @@ $('list').addEventListener('change',function(e){
     };
     reader.readAsDataURL(file);
   }
+  if(e.target.classList.contains('sel')){selected[w.id]=e.target.checked;render();return;}
   if(e.target.getAttribute('data-f')==='category'){w.category=e.target.value;saveDraft();render();}
 });
 $('list').addEventListener('click',function(e){
@@ -209,7 +229,18 @@ $('list').addEventListener('click',function(e){
   }
   renumber(); saveDraft(); render();
 });
-['search','filter-cat','filter-pub'].forEach(function(id){$(id).addEventListener('input',render);});
+['search','filter-cat','filter-pub','filter-client'].forEach(function(id){$(id).addEventListener('input',function(){adminLimit=60;render();});});
+$('admin-more').addEventListener('click',function(){adminLimit+=60;render();});
+$('sel-all').addEventListener('click',function(){(window._visibleIds||[]).forEach(function(id){selected[id]=true;});render();});
+$('sel-none').addEventListener('click',function(){selected={};render();});
+function bulk(fn){var ids=Object.keys(selected).filter(function(k){return selected[k];});
+  if(!ids.length){alert('حدّد أعمال أولاً.');return;} fn(ids); renumber(); saveDraft(); render();}
+$('bulk-show').addEventListener('click',function(){bulk(function(ids){ids.forEach(function(id){var w=find(id);if(w)w.published=true;});status('👁️ تم إظهار '+ids.length+' عمل. انشر باش يبان التغيير للزوار.');});});
+$('bulk-hide').addEventListener('click',function(){bulk(function(ids){ids.forEach(function(id){var w=find(id);if(w)w.published=false;});status('🚫 تم إخفاء '+ids.length+' عمل. انشر باش يبان التغيير للزوار.');});});
+$('bulk-del').addEventListener('click',function(){bulk(function(ids){
+  if(!confirm('تحذف '+ids.length+' عمل من المعرض؟ (ملفات Drive ما غاديش تتمس)'))return;
+  works=works.filter(function(w){return ids.indexOf(w.id)===-1;}); selected={};
+  status('🗑️ تم حذف '+ids.length+' عمل من اللائحة. انشر باش يبان التغيير للزوار.');});});
 
 $('add').addEventListener('click',function(){
   var link=$('new-link').value.trim(), cover=$('new-cover').value.trim();
