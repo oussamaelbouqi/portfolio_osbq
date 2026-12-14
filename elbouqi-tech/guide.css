@@ -475,3 +475,18 @@ a:focus-visible,button:focus-visible,summary:focus-visible,.btn:focus-visible{ou
 footer{color:#2f4057}
 .foot-in{background:rgba(255,253,247,.94);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow-sm)}
 footer a{color:var(--cyan);font-weight:700}
+
+/* CTA contrast hard override (2026-12-14): defeat stale/cached layering; navy gradient ON TOP of zellige, ivory text. */
+body .cta, body main .cta, body .wrap .cta{
+  background-color:#071c36 !important;
+  background-image:linear-gradient(135deg,rgba(7,28,54,.98) 0%,rgba(10,34,64,.97) 55%,rgba(10,62,72,.96) 100%),var(--zellige-png) !important;
+  background-size:auto,384px 384px !important;
+  background-repeat:no-repeat,repeat !important;
+  background-position:center,center !important;
+  color:#fffdf7 !important;
+}
+body .cta h2, body main .cta h2{color:#fffdf7 !important}
+body .cta p, body main .cta p{color:#eef4fb !important}
+body .cta .keyword{background:#d4af37 !important;color:#211900 !important}
+body .cta .btn.primary{background:#d4af37 !important;color:#211900 !important}
+body .cta .btn.secondary{background:rgba(255,253,247,.14) !important;color:#fffdf7 !important;border-color:rgba(255,253,247,.7) !important}
