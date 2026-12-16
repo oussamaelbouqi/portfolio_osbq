@@ -76,22 +76,56 @@ document.querySelectorAll(".hub-box").forEach(function(box){
   if(printBtn)printBtn.addEventListener("click",function(){
     var old=printBtn.textContent;printBtn.disabled=true;printBtn.textContent="كيتصايب PDF…";
     var load=function(src){return new Promise(function(res,rej){var sc=document.createElement("script");sc.src=src;sc.onload=res;sc.onerror=rej;document.head.appendChild(sc);});};
-    var libs=window.html2canvas&&window.jspdf?Promise.resolve():
-      load("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js")
-      .then(function(){return load("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");});
-    libs.then(function(){
-      var target=document.querySelector("main.wrap")||document.body;
-      return window.html2canvas(target,{scale:1.6,useCORS:true,backgroundColor:"#f7f1e3",
-        onclone:function(doc){doc.querySelectorAll(".hub-actions,.topbar,.hub-search,.hub-filters").forEach(function(el){el.style.display="none";});}});
-    }).then(function(canvas){
+    (window.jspdf?Promise.resolve():load("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"))
+    .then(function(){
+      var W=1240,H=1754,M=90,CW=W-2*M;
+      var blocks=[];
+      var title=(document.querySelector("h1")||{}).textContent||document.title;
+      blocks.push({t:title.trim(),h:1});
+      var code=((box.querySelector(".hub-code")||{}).textContent||"").trim();
+      blocks.push({t:"ELBOUQI TECH • "+code+" • تقنية بالدارجة",h:3});
+      var payload=box.querySelector(".hub-payload");
+      if(payload)blocks.push({t:payload.textContent.trim(),box:true});
+      document.querySelectorAll("main.wrap h2,main.wrap h3,main.wrap p,main.wrap li").forEach(function(el){
+        if(el.closest(".hub-box"))return;
+        var t=el.textContent.replace(/\s+/g," ").trim();
+        if(t)blocks.push({t:t,h:el.tagName==="H2"?2:(el.tagName==="H3"?3:0),li:el.tagName==="LI"});
+      });
+      blocks.push({t:location.href,h:3});
+      var pages=[],cv=document.createElement("canvas");cv.width=W;cv.height=H;
+      var ctx=cv.getContext("2d"),y=M;
+      var newPage=function(){pages.push(cv.toDataURL("image/jpeg",0.88));
+        cv=document.createElement("canvas");cv.width=W;cv.height=H;ctx=cv.getContext("2d");y=M;bg();};
+      var bg=function(){ctx.fillStyle="#fdf8ec";ctx.fillRect(0,0,W,H);
+        ctx.fillStyle="#0b1e3a";ctx.fillRect(0,0,W,26);ctx.fillStyle="#e8b13c";ctx.fillRect(0,26,W,8);};
+      bg();
+      var wrap=function(text,font,maxW){ctx.font=font;var lines=[];
+        text.split("\n").forEach(function(para){var words=para.split(" "),line="";
+          words.forEach(function(w){var test=line?line+" "+w:w;
+            if(ctx.measureText(test).width>maxW&&line){lines.push(line);line=w;}else line=test;});
+          lines.push(line);});
+        return lines;};
+      blocks.forEach(function(b){
+        var size=b.h===1?52:(b.h===2?40:(b.h===3?30:32));
+        var font=(b.h?"700 ":"400 ")+size+"px Tajawal,Arial,sans-serif";
+        var lh=size*1.55,pad=b.box?34:0;
+        var lines=wrap((b.li?"• ":"")+b.t,font,CW-2*pad);
+        var bh=lines.length*lh+2*pad+(b.h?26:14);
+        if(y+bh>H-M&&y>M)newPage();
+        if(b.box){ctx.fillStyle="#0b1e3a";ctx.beginPath();
+          if(ctx.roundRect)ctx.roundRect(M,y,CW,bh,26);else ctx.rect(M,y,CW,bh);ctx.fill();}
+        ctx.font=font;ctx.textBaseline="top";
+        ctx.fillStyle=b.box?"#ffffff":(b.h===1?"#0b1e3a":(b.h?"#b07d10":"#26324a"));
+        var rtl=/[\u0600-\u06FF]/.test(b.t);
+        ctx.textAlign=rtl?"right":"left";ctx.direction=rtl?"rtl":"ltr";
+        lines.forEach(function(line,i){
+          ctx.fillText(line,rtl?W-M-pad:M+pad,y+pad+i*lh);});
+        y+=bh;
+      });
+      pages.push(cv.toDataURL("image/jpeg",0.88));
       var pdf=new window.jspdf.jsPDF("p","mm","a4");
-      var pw=210,ph=297,imgH=canvas.height*pw/canvas.width;
-      var img=canvas.toDataURL("image/jpeg",0.85);
-      var y=0,left=imgH;
-      pdf.addImage(img,"JPEG",0,y,pw,imgH);left-=ph;
-      while(left>0){y-=ph;pdf.addPage();pdf.addImage(img,"JPEG",0,y,pw,imgH);left-=ph;}
-      var code=(box.querySelector(".hub-code")||{}).textContent||"guide";
-      pdf.save("elbouqi-tech-"+code.trim().toLowerCase()+".pdf");
+      pages.forEach(function(img,i){if(i)pdf.addPage();pdf.addImage(img,"JPEG",0,0,210,297);});
+      pdf.save("elbouqi-tech-"+(code||"guide").toLowerCase()+".pdf");
       printBtn.textContent="تحمّل ✓";setTimeout(function(){printBtn.textContent=old;printBtn.disabled=false;},2200);
     }).catch(function(){printBtn.textContent=old;printBtn.disabled=false;window.print();});
   });
