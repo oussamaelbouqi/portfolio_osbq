@@ -58,3 +58,6 @@
  -webkit-mask-image:radial-gradient(closest-side,#000 72%,transparent 100%);mask-image:radial-gradient(closest-side,#000 72%,transparent 100%)}
 .post-card .hub-cover .hc-duo{width:122px;height:140px}
 @media(max-width:560px){.hub-cover .hc-duo{width:112px;height:132px}}
+.hub-cover .hc-title{color:#ffffff}
+.hub-cover .hc-foot{color:#c7d3ea}
+.post-card>.hub-code,.post-card>.tag{display:none}
