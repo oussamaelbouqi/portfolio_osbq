@@ -73,6 +73,27 @@ document.querySelectorAll(".hub-box").forEach(function(box){
       shareBtn.textContent="تنسخ الرابط ✓";setTimeout(function(){shareBtn.textContent="شارك الدليل";},2000);});}
   });
   var printBtn=box.querySelector("[data-hub-print]");
-  if(printBtn)printBtn.addEventListener("click",function(){window.print();});
+  if(printBtn)printBtn.addEventListener("click",function(){
+    var old=printBtn.textContent;printBtn.disabled=true;printBtn.textContent="كيتصايب PDF…";
+    var load=function(src){return new Promise(function(res,rej){var sc=document.createElement("script");sc.src=src;sc.onload=res;sc.onerror=rej;document.head.appendChild(sc);});};
+    var libs=window.html2canvas&&window.jspdf?Promise.resolve():
+      load("https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js")
+      .then(function(){return load("https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js");});
+    libs.then(function(){
+      var target=document.querySelector("main.wrap")||document.body;
+      return window.html2canvas(target,{scale:1.6,useCORS:true,backgroundColor:"#f7f1e3",
+        onclone:function(doc){doc.querySelectorAll(".hub-actions,.topbar,.hub-search,.hub-filters").forEach(function(el){el.style.display="none";});}});
+    }).then(function(canvas){
+      var pdf=new window.jspdf.jsPDF("p","mm","a4");
+      var pw=210,ph=297,imgH=canvas.height*pw/canvas.width;
+      var img=canvas.toDataURL("image/jpeg",0.85);
+      var y=0,left=imgH;
+      pdf.addImage(img,"JPEG",0,y,pw,imgH);left-=ph;
+      while(left>0){y-=ph;pdf.addPage();pdf.addImage(img,"JPEG",0,y,pw,imgH);left-=ph;}
+      var code=(box.querySelector(".hub-code")||{}).textContent||"guide";
+      pdf.save("elbouqi-tech-"+code.trim().toLowerCase()+".pdf");
+      printBtn.textContent="تحمّل ✓";setTimeout(function(){printBtn.textContent=old;printBtn.disabled=false;},2200);
+    }).catch(function(){printBtn.textContent=old;printBtn.disabled=false;window.print();});
+  });
 });
 })();
