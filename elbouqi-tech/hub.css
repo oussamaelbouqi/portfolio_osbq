@@ -33,3 +33,23 @@
 .hub-verify span{border:1px solid var(--line,#e2d5b8);border-radius:999px;padding:4px 12px}
 @media(max-width:640px){.hub-box,.hub-search{padding:16px}.hub-go{flex:1}.hub-actions .hub-btn{flex:1 1 140px}}
 @media print{.topbar,.hub-search,.hub-filters,.hub-actions,.cta,.soc,footer{display:none!important}.hub-box{break-inside:avoid;box-shadow:none}.hub-payload{max-height:none;background:#fff;color:#000;border:1px solid #999}}
+/* Per-article cover head (card + article), original Elbouqi Tech identity */
+.hub-cover{--glow:rgba(212,175,55,.5);position:relative;overflow:hidden;border-radius:20px;background:
+ radial-gradient(420px 220px at 12% 0%,var(--glow),transparent 65%),
+ linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+ linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px),
+ linear-gradient(135deg,#0a2240,#050d1f 70%);
+ background-size:auto,34px 34px,34px 34px,auto;color:#fff;padding:22px;display:flex;gap:18px;align-items:center;justify-content:space-between;min-height:168px;margin:0 0 18px;border:1px solid rgba(212,175,55,.45)}
+.hub-cover .hc-text{position:relative;z-index:1}
+.hub-cover .hc-badge{display:inline-block;background:#d4af37;color:#071633;font-weight:800;border-radius:999px;padding:3px 12px;font-size:.85rem;margin-bottom:10px}
+.hub-cover .hc-title{font-family:"El Messiri",serif;font-size:clamp(1.5rem,4.5vw,2.3rem);font-weight:700;line-height:1.25;margin:0}
+.hub-cover .hc-title .gold{color:#ffd21f}
+.hub-cover .hc-foot{margin-top:10px;font-family:"JetBrains Mono",monospace;font-size:.75rem;letter-spacing:.14em;color:#aebdd6;direction:ltr;text-align:right}
+.hub-cover .hc-icon{flex:0 0 auto;width:104px;height:104px;border:1.5px solid rgba(212,175,55,.65);border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.05)}
+.hub-cover .hc-icon .msr{font-size:54px;color:#ffd21f}
+.post-card .hub-cover{min-height:150px;padding:18px;margin:-4px -4px 14px}
+.post-card .hub-cover .hc-title{font-size:1.45rem}
+.post-card .hub-cover .hc-icon{width:78px;height:78px}
+.post-card .hub-cover .hc-icon .msr{font-size:40px}
+@media(max-width:560px){.hub-cover{padding:18px;min-height:150px}.hub-cover .hc-icon{width:76px;height:76px}.hub-cover .hc-icon .msr{font-size:40px}}
+@media print{.hub-cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
